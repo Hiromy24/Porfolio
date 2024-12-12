@@ -3,15 +3,23 @@ import { NavLink } from 'react-router-dom'
 
 const Navbar = () => {
   return (
-    <header className="header">
-        <NavLink to="/" className="w-10 h-10 rounded-lg bg-black-500 items-center justify-center flex font-bold shadow-md">
-            <p className="text-green-600">HI</p>
-        </NavLink>
-        <nav className="flex gap-10 font-medium text-2xl">
-            <NavLink to="/frontend" className={({isActive}) => isActive ? 'text-green-600' : 'text-black-500'}>Frontend</NavLink>
-            <NavLink to="/backend" className={({isActive}) => isActive ? 'text-green-600' : 'text-black-500'}>Backend</NavLink>
-            <NavLink to="/game_development" className={({isActive}) => isActive ? 'text-green-600' : 'text-black-500'}>Game Development</NavLink>
-        </nav>
+    <header className="header min-w-[60%]  border-solid border-b-[0.5dvh]  border-green-700 ">
+      <NavLink to="/" className="flex items-center gap-5 "> 
+      <p className="w-10 h-10 rounded-lg items-center justify-center flex text-xl font-bold shadow-md text-green-hir bg-white">HI</p>
+      <section className=" w-56 h-14  flex flex-col font-bold ">
+        <p className="text-green-hir text-2xl">Henry Illescas</p>
+        <p className="text-white text-md">Fullstack Developer</p>
+      </section>
+      </NavLink>
+      <nav className="flex justify-center gap-14 font-medium text-xl navbar-hover-animation">
+        <NavLink to="/" className={({ isActive }) => isActive ? 'text-green-hir' : 'text-white '}>Inicio</NavLink>
+        <NavLink to="/aboutMe" className={({ isActive }) => isActive ? 'text-green-hir' : 'text-white '}>Sobre Mi</NavLink>
+        <NavLink to="/backend" className={({ isActive }) =>  isActive ? 'text-green-hir' : 'text-white '}>Backend</NavLink>
+        <NavLink to="/game_development" className={({ isActive }) => isActive ? 'text-green-hir' : 'text-white '}>Game Development</NavLink>
+      </nav>
+      <section>
+        
+      </section>
     </header>
   )
 }

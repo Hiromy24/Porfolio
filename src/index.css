@@ -7,14 +7,16 @@
 :root {
   --blue-rgb: 237 245 255;
   --green-rgb: 125 161 35;
+  --c-bGreen: #000c13;
+  --c-green: #228855; 
+
 }
 
 body {
   font-family: "Work Sans", sans-serif;
-  background-color: #000c13;
+  background-color: #161816;
+  color: white;
 }
-
-
 body:has(.card[data-color="blue"]:hover) {
   background-color: rgb(var(--blue-rgb) / 25%);
 }
@@ -23,6 +25,18 @@ body:has(.card[data-color="green"]:hover) {
   background-color: rgb(var(--green-rgb) / 25%);
 }
 
+.navbar-hover-animation > *:hover{
+  color: var(--c-green) ;
+  border-bottom: 1px solid white;
+  transition: all 0.3s;
+}
+
+.shadow-frontend{
+  text-shadow:  10px 10px 10px rgba(0,0,0,0.5);
+}
+.no-text-cursor{
+  cursor: default;
+}
 @layer utilities {
   .max-container {
     @apply max-w-5xl mx-auto sm:p-16 pb-12 !pt-[126px] px-8 min-h-[calc(100vh-80px)];
@@ -182,4 +196,10 @@ body:has(.card[data-color="green"]:hover) {
   border: #fff;
   box-shadow: 0.6vmin 0.6vmin #fff, 1vmin 1vmin #d2e4ff, 1vmin 1vmin #d2e4ff,
     0.65vmin 1vmin #d2e4ff, 1vmin 0.65vmin #d2e4ff;
+}
+.text-green-hir{
+  color: var(--c-green);
+}
+.bg-green-hir{
+  background-color: var(--c-breen);
 }
