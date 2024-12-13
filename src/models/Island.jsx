@@ -114,3 +114,6 @@ const Island = (props) => {
 useGLTF.preload('/scene.glb')
  
 export default Island
+
+
+

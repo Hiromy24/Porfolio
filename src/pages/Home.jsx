@@ -1,7 +1,7 @@
 import React from 'react'
 import { Canvas } from '@react-three/fiber'
 import Loader from '../components/Loader'
-import Island from '../models/Island'
+import Room from '../models/Room'
 import { Suspense } from 'react'
 
 {/*
@@ -11,10 +11,10 @@ import { Suspense } from 'react'
 */}
 const Home = () => {
 
-  const adjustIslandForScreenSize = () => {
+  const adjustRoomForScreenSize = () => {
     let screenScale = null
-    let screenPosition = [-6, -4.5, 2];
-    let rotation = [0.4, 1.9, 0];
+    let screenPosition = [-5, -0.5, 3];
+    let rotation = [0,0, 0];
 
     if (window.innerWidth < 768) {
       screenScale = [0.9, 0.9, 0.9];
@@ -23,7 +23,7 @@ const Home = () => {
     }
     return [screenScale, screenPosition, rotation ]
   }
-  const [islandScale, islandPosition, rotation] = adjustIslandForScreenSize();
+  const [RoomScale, RoomPosition, rotation] = adjustRoomForScreenSize();
   return (
     <section className="w-full h-screen relative">
       <Canvas 
@@ -37,9 +37,9 @@ const Home = () => {
           <hemisphereLight skyColor="#b1e1ff" groundColor="000000"intensity={1}/>
 
 
-          <Island
-            position = {islandPosition}
-            scale = {islandScale}
+          <Room
+            position = {RoomPosition}
+            scale = {RoomScale}
             rotation = {rotation}
           />
         </Suspense>

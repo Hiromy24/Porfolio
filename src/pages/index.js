@@ -1,6 +1,6 @@
 import Home from './Home';
 import AboutMe from './AboutMe';
-import Backend from './Backend';
+import Projects from './Projects';
 import GameDevelopment from './GameDevelopment';
 
-export { Home, AboutMe, Backend, GameDevelopment }; 
+export { Home, AboutMe, Projects, GameDevelopment }; 

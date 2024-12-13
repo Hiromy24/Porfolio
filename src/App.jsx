@@ -1,6 +1,6 @@
 import React from 'react'
 import {Route, BrowserRouter as Router, Routes} from 'react-router-dom';
-import {Home, AboutMe, Backend, GameDevelopment} from './pages';
+import {Home, AboutMe, Projects, GameDevelopment} from './pages';
 import Navbar from './components/Navbar';
 
 const App = () => {
@@ -11,9 +11,8 @@ const App = () => {
             <Routes>
             <Route path="/" element={<Home />} />
             <Route path='/aboutMe' element={<AboutMe />} />
-            <Route path='/backend' element={<Backend />} />
+            <Route path='/Projects' element={<Projects />} />
             <Route path='/game_development' element={<GameDevelopment/>}/>
-
             </Routes>
         </Router>
     </main>
