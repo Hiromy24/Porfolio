@@ -219,23 +219,17 @@ const Room = (props) => {
         scale={0.9}
       />
       <mesh
-        
-        
         geometry={nodes.PatasSofa2.geometry}
         material={materials.PatasSofa}
         position={[3.032, -0.054, 2.309]}
         scale={0.9}
       />
       <mesh
-        
-        
         geometry={nodes.CuerpoMini.geometry}
         material={materials.Sofa}
         position={[2.895, 0.163, 2.209]}
       />
       <mesh
-        
-        
         geometry={nodes.PatasSofaMini.geometry}
         material={materials.PatasSofa}
         position={[2.736, -0.062, 2.345]}
@@ -243,12 +237,13 @@ const Room = (props) => {
       />
       <mesh   geometry={nodes.Cube001.geometry} material={materials.Gris} />
       <mesh
-        
-        
         geometry={nodes.Cube001_1.geometry}
         material={materials.Crema}
       />
-      <OrbitControls/>
+      <OrbitControls enableDamping={false} 
+      minAzimuthAngle={-Math.PI /8}
+      maxAzimuthAngle={Math.PI /8}/>
+      
     </a.group>
   )
 }

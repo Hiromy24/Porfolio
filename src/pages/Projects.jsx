@@ -11,7 +11,7 @@ const Projects = () => {
             <li className="">Todos mis Proyectos</li>
             <li className="">Frontend</li>
             <li className="">Backend</li>
-            <li className={({TabActive})}>Game Development</li>
+            <li>Game Development</li>
           </ul>
         </section>
 
