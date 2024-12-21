@@ -1,3 +1,4 @@
+import { fromJSON } from 'postcss';
 import React, {useState} from 'react'
 
 
@@ -7,15 +8,15 @@ const Projects = () => {
   const [activeCategory, setActiveCategory] = useState("all");
 
   const projects = [
-    {id:1, name:"RutaSinBaches", categories:["frontend", "backend"]},
+    {id:1, src:"src/assets/img/cineMagic.png", alt:"CineMagic" , name:"RutaSinBaches", description:"Aplicación para la gestión y reporte de problemas urbanos con respuesta ágil.", categories:["frontend", "backend"]},
 
-    {id:2, name:"RutaSinBaches", categories:["frontend", "backend"]},
+    {id:2, name:"CineMagic", description:"waos", categories:["frontend", "backend"]},
 
-    {id:3, name:"RutaSinBaches", categories:["frontend", "backend"]},
+    {id:3, name:"RutaSinBaches", description:"waos", categories:["frontend", "backend"]},
 
-    {id:4, name:"RutaSinBaches", categories:["frontend", "backend"]},
+    {id:4, name:"RutaSinBaches", description:"waos", categories:["frontend", "backend"]},
 
-    {id:5, name:"RutaSinBaches", categories:["frontend", "backend"]}
+    {id:5, name:"RutaSinBaches", description:"waos", categories:["frontend", "backend"]}
 
 
   ];
@@ -52,15 +53,15 @@ const Projects = () => {
               activeCategory === "all" || project.categories.includes(activeCategory)
           )
             .map((project)=>(
-              
               <section
                 key={project.id}
-                className="bg-gray-600 m-1 rounded h-[30rem] border-2 border-white p-4 "
+                className="bg-green-hir m-1 rounded  border-2 border-white p-4 "
               >
+                <img src= {project.src} alt={project.alt} className='rounded'/>
                 <h1 className="text-2xl">
                   {project.name}
                 </h1>
-                <p className='text-green-600'>holaa</p>
+                <p className='text-green-hir'>{project.description}</p>
               </section>
             ))}
         </section>

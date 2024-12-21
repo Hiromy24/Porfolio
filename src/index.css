@@ -16,7 +16,7 @@ html {
 
 body {
   font-family: "Work Sans", sans-serif;
-  background-color: #161816;
+  background-color: var(--c-bGreen);
   color: white;
 }
 body:has(.card[data-color="blue"]:hover) {
