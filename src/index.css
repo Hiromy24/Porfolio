@@ -9,9 +9,9 @@ html {
 :root {
   --blue-rgb: 237 245 255;
   --green-rgb: 125 161 35;
-  --c-bGreen: #000c13;
+  --c-bGreen: #1c1c1c;
   --c-green: #228855; 
-
+  --c-bg-about: #272529 ;
 }
 
 body {
@@ -202,4 +202,6 @@ body:has(.card[data-color="green"]:hover) {
 }
 .bg-green-hir{
   background-color: var(--c-bGreen);
+}
+#aboutMe{
 }

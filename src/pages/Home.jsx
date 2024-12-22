@@ -30,7 +30,7 @@ const Home = () => {
 
   return (
     
-    <section id = 'home' className="w-full h-screen relative hirBg">
+    <section id = 'home' className="w-full h-screen relative hirBg ">
       <Canvas 
       className="w-full h-screen bg-transparent"
        camera={{near:0.1, far:300} }

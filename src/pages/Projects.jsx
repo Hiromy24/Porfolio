@@ -55,13 +55,13 @@ const Projects = () => {
             .map((project)=>(
               <section
                 key={project.id}
-                className="bg-green-hir m-1 rounded  border-2 border-white p-4 "
+                className="m-1 p-4 rounded border-2 border-gray-500"
               >
-                <img src= {project.src} alt={project.alt} className='rounded'/>
-                <h1 className="text-2xl">
+                <h1 className="text-2xl absolute top-[33%]">
                   {project.name}
                 </h1>
-                <p className='text-green-hir'>{project.description}</p>
+                <img src= {project.src} alt={project.alt} className='rounded mb-5'/>
+                <p className=''>{project.description}</p>
               </section>
             ))}
         </section>
