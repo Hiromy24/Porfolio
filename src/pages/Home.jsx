@@ -1,10 +1,11 @@
 import React from 'react'
-import { Canvas } from '@react-three/fiber'
 import Loader from '../components/Loader'
 import Room2 from '../models/Room2'
-import { Suspense } from 'react'
 import AboutMe from './AboutMe'
 import Projects from './Projects'
+import Dock from '../components/Dock'
+import { Canvas } from '@react-three/fiber'
+import { Suspense } from 'react'
 import { OrbitControls } from '@react-three/drei'
 {/*
   <div className="absolute top-28 left-0 right-0 z-10 flex items-center justify-center">
@@ -29,7 +30,7 @@ const Home = () => {
 
   return (
     
-    <section className="w-full h-screen relative hirBg">
+    <section id = 'home' className="w-full h-screen relative hirBg">
       <Canvas 
       className="w-full h-screen bg-transparent"
        camera={{near:0.1, far:300} }
@@ -78,7 +79,7 @@ const Home = () => {
       </Canvas>
       <AboutMe/>
       <Projects/>
-
+      <Dock/>
     </section>
   )
 }
