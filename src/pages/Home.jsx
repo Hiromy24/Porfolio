@@ -17,7 +17,7 @@ const Home = () => {
   const adjustRoomForScreenSize = () => {
     let screenScale = null; 
     let screenPosition = [5, 0, -0.8];
-    let rotation = [0,4.7, 0];
+    let rotation = [0,4.702, 0];
 
     if (window.innerWidth < 768) {
       screenScale = [0.9, 0.9, 0.9];
@@ -48,32 +48,30 @@ const Home = () => {
       <OrbitControls 
                   onChange={(e) => {
                     const { position } = e.target.object;
-                    
                     const minX = -4.4; 
-                    const maxX = 4.7;
+                    const maxX = 4.4;
                     position.x = Math.max(minX, Math.min(maxX, position.x));
                     position.y = 1.5;
                     position.z = 4.7;
                     const deltaX = e.target.target.x - position.x;
-                    const deltaY = e.target.target.y - position.y; 
       
-                    if (position.x === minX && deltaX < 0) {
+                    if (position.x === minX && deltaX < 0  ) {
                       position.x = minX; 
                       e.target.target.x = minX; 
                     }
-                    if (position.x === maxX && deltaX > 0) {
+                    if (position.x === maxX && deltaX > 0 ) {
                       position.x = maxX; 
                       e.target.target.x = maxX; 
                     }
                   }}
       enableDamping={true} 
       enableZoom={false}
-      minAzimuthAngle={6.2}
-      setAzimuthalAngle={6.25}
-      maxAzimuthAngle={6.3}
-      minPolarAngle={1.1}
-      setPolarAngle={1.15}
-      maxPolarAngle={1.2}
+      minAzimuthAngle={6.27}
+      setAzimuthalAngle={6.27}
+      maxAzimuthAngle={6.27}
+      minPolarAngle={1.13}
+      setPolarAngle={1.13}
+      maxPolarAngle={1.13}
       />
         </Suspense>
       </Canvas>

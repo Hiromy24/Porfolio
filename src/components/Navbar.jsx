@@ -11,12 +11,14 @@ const Navbar = () => {
         <p className="text-white text-md">Fullstack Developer</p>
       </section>
       </NavLink>
+      {/* 
       <nav className="flex justify-center gap-14 font-medium text-xl navbar-hover-animation">
         <NavLink to="/" className={({ isActive }) => isActive ? 'text-green-hir' : 'text-white '}>Inicio</NavLink>
         <NavLink to="/aboutMe" className={({ isActive }) => isActive ? 'text-green-hir' : 'text-white '}>Sobre Mi</NavLink>
         <NavLink to="/Projects" className={({ isActive }) =>  isActive ? 'text-green-hir' : 'text-white '}>Proyectos</NavLink>
         <NavLink to="/game_development" className={({ isActive }) => isActive ? 'text-green-hir' : 'text-white '}>Game Development</NavLink>
       </nav>
+        */}
     </header>
   )
 }
