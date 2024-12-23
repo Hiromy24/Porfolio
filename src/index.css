@@ -240,13 +240,24 @@ body:has(.card[data-color="green"]:hover) {
 #aboutMe{
 
 }
-.gridSectionTheme{
+
+.border-gray{
+ border-color: var(--c-gray-grid);
+}
+.system-box{
   font-family: var(--font-family);
+  border: 2px solid var(--c-gray-grid);
+  border-radius: 0.25rem;
+
+}
+.system-box-header{
+  color: var(--c-gray-grid-text);
+  padding-top: 0;
+
+}
+.gridSectionTheme{
   color: var(--c-gray-grid-text);
   margin: 0.5rem;
-  border-radius: 0.25rem;
-  border: 2px solid ;
-  border-color: var(--c-gray-grid);
   padding: 1rem;
   padding-top: 0;
 
@@ -261,13 +272,12 @@ body:has(.card[data-color="green"]:hover) {
   color: white;
 }
 
-
 .tooltip-text {
-  visibility: hidden;
-  width: fit-content;
   background-color: var(--c-bg-about);
   border: 2px solid var(--c-gray-grid);
   color: white;
+  visibility: hidden;
+  width: fit-content;
   text-align: center;
   border-radius: 5px;
   padding: 5px;
