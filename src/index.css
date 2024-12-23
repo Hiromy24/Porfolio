@@ -240,7 +240,10 @@ body:has(.card[data-color="green"]:hover) {
 #aboutMe{
 
 }
-
+.filter-active{
+  background-color: var(--c-gray-grid);
+  color: var(--c-bGreen);
+}
 .border-gray{
  border-color: var(--c-gray-grid);
 }
@@ -260,7 +263,6 @@ body:has(.card[data-color="green"]:hover) {
   margin: 0.5rem;
   padding: 1rem;
   padding-top: 0;
-
 }
 
 .gridSectionTheme img{

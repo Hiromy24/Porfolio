@@ -26,19 +26,22 @@ const Projects = () => {
     <section id='projects' className="relative flex lg:flex-row flex-col ">
       <div className="flex-1  min-w-[90%] flex flex-col max-container">
         <h1 className="head-text shadow-frontend no-text-cursor pb-2 self-center">Mis Proyectos</h1>
-        <section className=" system-box self-end  mb-2 rounded">
-          <ul className="flex gap-3 h-14 font-bold items-center justify-center 
+        <section className=" system-box self-end  mb-2 rounded flex flex-col">
+
+          <h1 className='  inline-flex relative bg-green-hir px-2 max-w-fit system-box-header top-[-0.8rem] left-2 max-h-fit'> filtros</h1>
+
+          <ul className="flex gap-3 h-14 font-bold items-center justify-center mt-[-1.4rem]
           // rounded-lg max-w-fit px-3 ">
-            <li className={activeCategory === "all" ? "active":" "} 
+            <li className={activeCategory === "all" ? "filter-active":" "} 
               onClick={() => categoryFilter("all")}>Todos mis Proyectos</li>
 
-            <li className={activeCategory === "frontend" ? "active":" "} 
+            <li className={activeCategory === "frontend" ? "filter-active":" "} 
               onClick={() => categoryFilter("frontend")}>Frontend</li>
 
-            <li className={activeCategory === "backend" ? "active":" "} 
+            <li className={activeCategory === "backend" ? "filter-active":" "} 
               onClick={() => categoryFilter("backend")}>Backend</li>
 
-            <li className={activeCategory === "gameDevelopment" ? "active":" "} 
+            <li className={activeCategory === "gameDevelopment" ? "filter-active":" "} 
               onClick={() => categoryFilter("gameDevelopment")}>Game Development</li>
           </ul>
         </section>
