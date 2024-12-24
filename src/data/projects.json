@@ -14,29 +14,8 @@
       "alt": "CineMagic",
       "name": "CineMagic",
       "description": "Plataforma web informativa de películas.",
-      "categories": ["frontend", "backend"],
+      "categories": ["frontend"],
       "toolsIcons": ["html", "css", "js"]
-    },
-    {
-      "id": 3,
-      "name": "Otro Proyecto 1",
-      "description": "Descripción de otro proyecto.",
-      "categories": ["frontend", "backend"],
-      "toolsIcons": []
-    },
-    {
-      "id": 4,
-      "name": "Otro Proyecto 2",
-      "description": "Descripción de otro proyecto.",
-      "categories": ["frontend", "backend"],
-      "toolsIcons": []
-    },
-    {
-      "id": 5,
-      "name": "Otro Proyecto 3",
-      "description": "Descripción de otro proyecto.",
-      "categories": ["frontend", "backend"],
-      "toolsIcons": []
     }
   ]
   
