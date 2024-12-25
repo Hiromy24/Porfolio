@@ -32,10 +32,9 @@ const Home = () => {
     
     <section id = 'home' className=" w-full h-screen relative ">
 
-      <section className='system-box w-[90%] mx-auto mt-[8rem] min-h-fit '>
-        <h1 className='system-box-header relative bg-green-hir px-2 max-w-fit top-[-0.8rem] left-2 max-h-fit'>Home</h1>
+      <section className='system-box h-[40vw] w-[90%] mx-auto mt-[8rem] after:content-["Home"] '>
         <Canvas 
-        className="bg-transparent"
+        className="bg-transparent "
         camera={{near:0.1, far:300} }
         >
           <Suspense fallback= {<Loader/>}>
