@@ -1,21 +1,23 @@
 [
     {
       "id": 1,
-      "src": "src/assets/img/rutaSinBaches.png",
+      "src": "src/assets/img/rutaSinBaches.webp",
       "alt": "RutaSinBaches",
       "name": "RutaSinBaches",
       "description": "Aplicación para la gestión y reporte de problemas urbanos con respuesta ágil.",
       "categories": ["frontend", "backend"],
-      "toolsIcons": ["java", "aws", "sql"]
+      "toolsIcons": ["java", "aws", "sql"],
+      "github": "https://github.com/Hiromy24/RutaSinBaches"
     },
     {
       "id": 2,
-      "src": "src/assets/img/cinemagic.png",
+      "src": "src/assets/img/cinemagic.webp",
       "alt": "CineMagic",
       "name": "CineMagic",
       "description": "Plataforma web informativa de películas.",
       "categories": ["frontend"],
-      "toolsIcons": ["html", "css", "js"]
+      "toolsIcons": ["html", "css", "js"],
+      "github": "https://github.com/exluyt/CineMagic"
     }
   ]
   

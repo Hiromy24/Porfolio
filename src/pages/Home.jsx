@@ -7,11 +7,7 @@ import Dock from '../components/Dock'
 import { Canvas } from '@react-three/fiber'
 import { Suspense } from 'react'
 import { OrbitControls } from '@react-three/drei'
-{/*
-  <div className="absolute top-28 left-0 right-0 z-10 flex items-center justify-center">
-  POPUP
-</div>
-*/}
+
 const Home = () => {
 
   const adjustRoomForScreenSize = () => {
@@ -32,7 +28,7 @@ const Home = () => {
     
     <section id = 'home' className=" w-full h-screen relative ">
 
-      <section className='system-box w-[90%] mx-auto mt-[8rem] min-h-fit '>
+      <section className='system-box w-[90%] h-[40vw] mx-auto mt-[8rem] min-h-fit '>
         <h1 className='system-box-header relative bg-green-hir px-2 max-w-fit top-[-0.8rem] left-2 max-h-fit'>Home</h1>
         <Canvas 
         className="bg-transparent"

@@ -17,9 +17,12 @@ const Projects = () => {
   const projects = projectData
   
   const categoryFilter = (category) => {
-    setActiveCategory(category)
+    if(category === activeCategory){
+      setActiveCategory('all')
+    }else{
+      setActiveCategory(category)
+    }
   };
-
 
 
   return (
@@ -27,22 +30,18 @@ const Projects = () => {
       <div className="flex-1  min-w-[90%] flex flex-col max-container gap-4">
         <h1 className=" text-4xl shadow-frontend no-text-cursor  self-center">Mis Proyectos</h1>
 
-        <section className=" system-box self-end  mb-2 rounded flex flex-col mx-3">
+        <section className={`system-box self-end  mb-2 rounded flex flex-col mx-3 ${activeCategory !== 'all' ? 'filter-box-active' : ''}`}>
           <h1 className='  inline-flex relative bg-green-hir px-2 max-w-fit system-box-header top-[-0.8rem] left-2 max-h-fit'> filtros</h1>
-          <ul className="flex gap-3 h-14 font-bold items-center justify-center mt-[-1.4rem]
+          <ul  className="flex gap-3  p-3 font-bold items-center justify-center mt-[-1.4rem]
           // rounded-lg max-w-fit px-3 ">
-            <li className={activeCategory === "all" ? "filter-active":" "} 
-              onClick={() => categoryFilter("all")}>Todos mis Proyectos</li>
 
-            <li className={activeCategory === "frontend" ? "filter-active":" "} 
+
+            <li className={`btn p-1 ${activeCategory === "frontend" ? "filter-active" : ""}`}
               onClick={() => categoryFilter("frontend")}>Frontend</li>
 
-            <li className={activeCategory === "backend" ? "filter-active":" "} 
+            <li className={`btn p-1 ${activeCategory === "backend" ? "filter-active" : ""}`}
               onClick={() => categoryFilter("backend")}>Backend</li>
-            {/* 
-            <li className={activeCategory === "gameDevelopment" ? "filter-active":" "} 
-              onClick={() => categoryFilter("gameDevelopment")}>Game Development</li>
-            */}
+
           </ul>
         </section>
 
@@ -56,19 +55,28 @@ const Projects = () => {
                 key={project.id}
                 className="system-box gridSectionTheme font-poppins"
               >
-                <h1 className="text-2xl relative inline-block top-[-1rem] bg-green-hir px-2"> {project.name} </h1>
+                <h1 className="system-box-header text-2xl relative inline-block top-[-1rem] bg-green-hir px-2"> {project.name} </h1>
                 <section className='h-[280px] items-center justify-center flex flex-col'>
-                <img src= {project.src} alt={project.alt} className='rounded tooltip flex  '/>
-                <span className='tooltip-text'>{project.alt}</span>
+                  <img src= {project.src} alt={project.alt} className='rounded tooltip flex w-[480px] h-[270px] '/>
+                  <span className='tooltip-text'>{project.alt}</span>
                 </section>
                 <p className='text-green-hir lg:min-h-14 md:min-h-24'>{project.description}</p>
-                <section className='flex gap-2 mt-2 text-4xl  '>
-                {project.toolsIcons.map((tool) => (
-                  <span key={tool} >
-                    {iconMapping[tool]}
-                    <p className='text-sm text-center uppercase pt-1'>{tool}</p>
-                  </span>
-                ))}
+                <section className='flex justify-between'>
+
+                  <section className='flex gap-2 mt-2 text-4xl  '>
+                    {project.toolsIcons.map((tool) => (
+                      <div key={tool}>
+                        {iconMapping[tool]}
+                        <p className='text-sm text-center uppercase pt-1'>{tool}</p>
+                      </div>
+                    )
+                  )}
+                    
+                  </section >
+                  <section className='flex mt-2 self-center'>
+                    <a href={project.github} target='_blank' className=' btn max-h-fit flex items-center justify-center gap-2 px-2'> Codigo <span className='fa-brands fa-github text-4xl'></span></a>
+
+                  </section>
                 </section>
               </section>
             ))}
