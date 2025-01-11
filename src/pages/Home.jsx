@@ -1,15 +1,16 @@
 import React from 'react'
-import Loader from '../components/Loader'
-import Room2 from '../models/Room2'
 import AboutMe from './AboutMe'
 import Projects from './Projects'
 import Dock from '../components/Dock'
+/*
+import Loader from '../components/Loader'
+import Room2 from '../models/Room2'
 import { Canvas } from '@react-three/fiber'
 import { Suspense } from 'react'
 import { OrbitControls } from '@react-three/drei'
-
+*/
 const Home = () => {
-
+/*
   const adjustRoomForScreenSize = () => {
     let screenScale = null; 
     let screenPosition = [5, 0, -0.8];
@@ -23,11 +24,13 @@ const Home = () => {
     return [screenScale, screenPosition, rotation ]
   }
   const [RoomScale, RoomPosition, rotation] = adjustRoomForScreenSize();
-
+*/
   return (
     
     <section id = 'home' className=" w-full h-screen relative ">
 
+{/** 
+ * 
       <section className='system-box w-[90%] h-[40vw] mx-auto mt-[8rem] min-h-fit '>
         <h1 className='system-box-header relative bg-green-hir px-2 max-w-fit top-[-0.8rem] left-2 max-h-fit'>Home</h1>
         <Canvas 
@@ -74,6 +77,8 @@ const Home = () => {
           </Suspense>
         </Canvas>
       </section>
+                        */}
+
       <AboutMe/>
       <Projects/>
       <Dock/>

@@ -26,6 +26,7 @@ body {
   cursor: default;
 }
 @layer utilities {
+
   .max-container {
     @apply max-w-5xl mx-auto sm:p-16 pb-12 !pt-[126px] px-8 min-h-[calc(100vh-80px)];
   }
@@ -42,14 +43,16 @@ body {
   .textarea {
     @apply block p-2.5 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-200 focus:ring-blue-500 focus:border-blue-500 mt-2.5 font-normal shadow-card;
   }
-
   .btn {
     transition: all 0.3s;
-    @apply text-sm rounded-[0.25rem] 
+    @apply  rounded-[0.25rem] 
   }
   .btn:hover{
     transition: all 0.3s;
     background-color: var(--c-green);
+  }
+  .dock-btn{
+    @apply hover:bg-gray-900 bg-gray-700 w-12 h-12 rounded-sm hover:text-gray-200
   }
   .header {
     @apply flex justify-between items-center sm:px-16 px-8 py-2 max-w-5xl mx-auto fixed top-0 bg-transparent z-10 right-0 left-0;
@@ -61,10 +64,10 @@ body {
   color: var(--c-green);
 }
 .bg-green-hir{
-  background-color: var(--c-bGreen);
+  background-color: var(--c-system);
 }
-#aboutMe{
-
+.bg-green-hir2{
+  background-color: var(--c-green);
 }
 .filter-box-active{
   border-color: var(--c-green) !important;
@@ -76,31 +79,39 @@ body {
 .border-gray{
  border-color: var(--c-gray-grid);
 }
-.system-font{
-  font-family: var(--font-family);
-}
-.system-box{
-  font-family: var(--font-family);
-  border: 2px solid var(--c-gray-grid);
-  border-radius: 0.25rem;
-  transition: all 0.5s;
-}
-.system-box-header{
-  transition: all 0.5s;
-  color: var(--c-system-header);
-  padding-top: 0;
-  background-color: var(--c-system);
+/*#region System*/
+  .system-font{
+    font-family: var(--font-family);
+  }
+  .system-box-nh{
+    font-family: var(--font-family);
+    border: 2px solid var(--c-gray-grid);
+    border-radius: 0.25rem;
+  }
+  .system-box{
+    font-family: var(--font-family);
+    border: 2px solid var(--c-gray-grid);
+    border-radius: 0.25rem;
+    transition: all 0.5s;
+  }
+  .system-box-header{
+    transition: all 0.5s;
+    color: var(--c-system-header);
+    padding-top: 0;
+    background-color: var(--c-system);
+    user-select: none;
+  }
 
-}
-.system-box:hover {
-  transition: all 0.5s;
-  border-color: var(--c-green);
-}
-.system-box:hover .system-box-header{
-  transition: all 0.5s;
-  color: var(--c-green);
-  
-}
+  .system-box:hover {
+    transition: all 0.5s;
+    border-color: var(--c-green);
+  }
+  .system-box:hover .system-box-header{
+    transition: all 0.5s;
+    color: var(--c-green);
+    
+  }
+/*#endregion System*/
 
 .gridSectionTheme{
   color: var(--c-system-header);
@@ -141,4 +152,12 @@ body {
   visibility: visible;
   opacity: 1;
   transform: translate(-50%) translateY(-50%);
+}
+.test::before{
+  left: 0.5rem;
+  top: -0.8rem;
+  position: absolute;
+  background-color: var(--c-system);
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
 }

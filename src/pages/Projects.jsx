@@ -56,11 +56,11 @@ const Projects = () => {
                 className="system-box gridSectionTheme font-poppins"
               >
                 <h1 className="system-box-header text-2xl relative inline-block top-[-1rem] bg-green-hir px-2"> {project.name} </h1>
-                <section className='h-[280px] items-center justify-center flex flex-col'>
-                  <img src= {project.src} alt={project.alt} className='rounded tooltip flex w-[480px] h-[270px] '/>
+                <section className=' items-center justify-center flex flex-col'>
+                  <img src= {project.src} alt={project.alt} className='rounded tooltip flex h-[240px] object-cover'/>
                   <span className='tooltip-text'>{project.alt}</span>
                 </section>
-                <p className='text-green-hir lg:min-h-14 md:min-h-24'>{project.description}</p>
+                <p className='text-green-hir lg:min-h-18 md:min-h-24 '>{project.description}</p>
                 <section className='flex justify-between'>
 
                   <section className='flex gap-2 mt-2 text-4xl  '>
