@@ -10,13 +10,9 @@ const AboutMe = () => {
             <section className=' mx-20'>
               <h1 className='text-5xl font-bold pb-2 '>Hola, soy <span className='text-green-hir'>Henry Illescas</span></h1>
               <p>
-                Soy un Desarrollador apasionado por la <span className='text-green-hir'>
-                  programacion</span>, el <span className='text-green-hir'>diseño</span> 
-                  , la <span className='text-green-hir'>musica</span> y los <span className='text-green-hir'>videojuegos</span>
-                siempre disfruto al aprender algo nuevo , actualmente estoy viviendo en 
-                españa y estoy cursando un grado superior en desarollo de 
-                aplicaciones multiplataforma
-                   
+              Soy un desarrollador apasionado por la programación, el diseño, la música y los videojuegos. 
+              Siempre disfruto al aprender algo. Actualmente estoy viviendo en España y estoy cursando un 
+              grado superior en desarrollo de aplicaciones multiplataforma 
               </p>
             </section>
             <section className='flex justify-center gap-20'>
