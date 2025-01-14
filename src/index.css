@@ -8,10 +8,10 @@ html {
 :root {
   --font-family: "JetBrains Mono", monospace;
   --c-system: #1c1c1c;
+  --c-system-header: #c5c4c4;
   --c-green: #228855; 
   --c-bg-about: #272529 ;
   --c-gray-grid: #ffffff31;
-  --c-system-header: #c5c4c4;
 }
 
 body {
@@ -26,7 +26,9 @@ body {
   cursor: default;
 }
 @layer utilities {
-
+  .f-col {
+    @apply flex flex-col;
+  }
   .max-container {
     @apply max-w-5xl mx-auto sm:p-16 pb-12 !pt-[126px] px-8 min-h-[calc(100vh-80px)];
   }
@@ -58,8 +60,10 @@ body {
     @apply flex justify-between items-center sm:px-16 px-8 py-2 max-w-5xl mx-auto fixed top-0 bg-transparent z-10 right-0 left-0;
     background-color: var(--c-bGreen);
   }
+  .system-header{
+    font-size:clamp(1.2rem, 2.5vw, 4rem); ;
+  }
 }
-
 .text-green-hir{
   color: var(--c-green);
 }
