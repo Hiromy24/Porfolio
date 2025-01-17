@@ -18,6 +18,16 @@
       "categories": ["frontend"],
       "toolsIcons": ["html", "css", "js"],
       "github": "https://github.com/exluyt/CineMagic"
+    },
+    {
+      "id": 3,
+      "src": "src/assets/img/cinemagic.webp",
+      "alt": "PPT_Game",
+      "name": "PPT_Game",
+      "description": "Juego de piedra papel o tijera, con matchmaking manejado desde una maquina virtual.",
+      "categories": ["frontend", "backend"],
+      "toolsIcons": ["java", "aws"],
+      "github": "https://github.com/Hiromy24/PPTGame"
     }
   ] 
   

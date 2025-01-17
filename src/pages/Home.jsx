@@ -26,11 +26,8 @@ const Home = () => {
   const [RoomScale, RoomPosition, rotation] = adjustRoomForScreenSize();
 */
   return (
-    
-    <section id = 'home' className=" w-full h-screen relative ">
-
-{/** 
- * 
+    <main id = 'home' className=" wrapper mt-8 ">
+{/**  
       <section className='system-box w-[90%] h-[40vw] mx-auto mt-[8rem] min-h-fit '>
         <h1 className='system-box-header relative bg-green-hir px-2 max-w-fit top-[-0.8rem] left-2 max-h-fit'>Home</h1>
         <Canvas 
@@ -48,7 +45,7 @@ const Home = () => {
               />
         <OrbitControls 
                     onChange={(e) => {
-                      const { position } = e.target.object;
+                      const { position } = e.target.object; 
                       const minX = -4.4; 
                       const maxX = 4.4;
                       position.x = Math.max(minX, Math.min(maxX, position.x));
@@ -76,13 +73,11 @@ const Home = () => {
                     />
           </Suspense>
         </Canvas>
-      </section>
-                        */}
-
+      </section>*/}
       <AboutMe/>
       <Projects/>
       <Dock/>
-    </section>
+    </main>
   )
 }
 

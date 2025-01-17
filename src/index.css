@@ -29,6 +29,9 @@ body {
   .f-col {
     @apply flex flex-col;
   }
+  .wrapper{
+    @apply container max-w-[80%]  md:max-w-[750px] lg:max-w-[860px] xl:max-w-[1140px] 2xl:max-w-[1440px] md:mx-auto ml-8 ;
+  }
   .max-container {
     @apply max-w-5xl mx-auto sm:p-16 pb-12 !pt-[126px] px-8 min-h-[calc(100vh-80px)];
   }
@@ -60,9 +63,12 @@ body {
     @apply flex justify-between items-center sm:px-16 px-8 py-2 max-w-5xl mx-auto fixed top-0 bg-transparent z-10 right-0 left-0;
     background-color: var(--c-bGreen);
   }
-  .system-header{
-    font-size:clamp(1.2rem, 2.5vw, 4rem); ;
-  }
+}
+.system-header{
+  font-size:clamp(1.2rem, 2.5vw, 3rem); ;
+}
+.text-p-clamp{
+  font-size:clamp(0.8rem, 1.2vw, 1.2rem);
 }
 .text-green-hir{
   color: var(--c-green);
@@ -119,7 +125,6 @@ body {
 
 .gridSectionTheme{
   color: var(--c-system-header);
-  margin: 0.5rem;
   padding: 1rem;
   padding-top: 0;
 }

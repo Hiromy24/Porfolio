@@ -19,8 +19,8 @@ const openSettings = () => {
 }
 */
   return (
-    <nav className="system-box bg-green-hir fixed flex flex-col md:flex-row p-2 justify-between justify-items-center
-     bottom-4 w-fit gap-3 right-0 transform -translate-x-8  hover:translate-y-[-0.5rem] transition-transform before:content-['dock'] test py-3">
+    <nav className="system-box bg-green-hir fixed flex flex-col lg:-translate-x-4  2xl:flex-row p-2 justify-between justify-items-center
+     bottom-4 w-fit gap-3 right-0 transform -translate-x-8  hover:translate-y-[-0.5rem] transition-transform before:content-['dock'] before:left-1 test py-3">
 
         <button onClick={() => scrollTo('top')}      className="dock-btn fas fa-home"> </button>
         <button onClick={() => scrollTo('aboutMe')}  className="dock-btn fas fa-address-card"> </button>
