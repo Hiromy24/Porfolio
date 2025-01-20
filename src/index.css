@@ -9,14 +9,18 @@ html {
   --font-family: "JetBrains Mono", monospace;
   --c-system: #1c1c1c;
   --c-system-header: #c5c4c4;
-  --c-green: #228855; 
   --c-bg-about: #272529 ;
   --c-gray-grid: #ffffff31;
+
+  --c-light-beige: #FDF7F4;
+  --c-green: #8EB486;
+  --c-dark-brown: #1a1514;
+  --c-light-brown: #997C70;
 }
 
 body {
   font-family: var(--font-family) ;
-  background-color: var(--c-system);
+  background-color: var(--c-dark-brown);
   color: white;
 }
 .shadow-frontend{
@@ -26,6 +30,11 @@ body {
   cursor: default;
 }
 @layer utilities {
+  .btn-w-bg{
+    @apply p-2 border-none ;
+    background-color: var(--c-light-brown);    
+  }
+
   .f-col {
     @apply flex flex-col;
   }
@@ -59,10 +68,29 @@ body {
   .dock-btn{
     @apply hover:bg-gray-900 bg-gray-700 w-12 h-12 rounded-sm hover:text-gray-200
   }
-  .header {
-    @apply flex justify-between items-center sm:px-16 px-8 py-2 max-w-5xl mx-auto fixed top-0 bg-transparent z-10 right-0 left-0;
-    background-color: var(--c-bGreen);
+  .header{
+    @apply flex w-full fixed border-b-2 items-center;
+    background-color: var(--c-dark-brown);
+    border-color: var(--c-green);
+    z-index: 9999
   }
+  .header header{
+    @apply wrapper flex justify-between;
+  }
+  #menu section{
+    display: none;
+    background-color: var(--c-dark-brown)
+  }
+  #menu-button-ul{
+    @apply f-col gap-2;
+  }
+  #menu-button-ul a{
+    @apply p-2 rounded-sm flex justify-between items-center text-base;
+    background-color: var(--c-light-brown);
+  }
+}
+.show{
+  display: block !important;
 }
 .system-header{
   font-size:clamp(1.2rem, 2.5vw, 3rem); ;
@@ -74,7 +102,7 @@ body {
   color: var(--c-green);
 }
 .bg-green-hir{
-  background-color: var(--c-system);
+  background-color: var(--c-dark-brown);
 }
 .bg-green-hir2{
   background-color: var(--c-green);
