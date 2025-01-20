@@ -96,7 +96,7 @@ body {
   font-size:clamp(1.2rem, 2.5vw, 3rem); ;
 }
 .text-p-clamp{
-  font-size:clamp(0.8rem, 1.2vw, 1.2rem);
+  font-size:clamp(0.8rem, 1.2vw, 1.3rem);
 }
 .text-green-hir{
   color: var(--c-green);
@@ -132,12 +132,17 @@ body {
     border-radius: 0.25rem;
     transition: all 0.5s;
   }
-  .system-box-header{
-    transition: all 0.5s;
+  .system-box-header::after{
     color: var(--c-system-header);
     padding-top: 0;
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
     background-color: var(--c-system);
     user-select: none;
+  }
+  .system-box-header:hover::after{
+    transition:all 0.5s;
+    color: var(--c-green);
   }
 
   .system-box:hover {
@@ -197,4 +202,32 @@ body {
   background-color: var(--c-system);
   padding-left: 0.5rem;
   padding-right: 0.5rem;
+}
+
+.fade{
+  opacity: 0;
+  animation: fadeAnim 1.5s linear ;
+  pointer-events: none;
+}
+@keyframes fadeAnim {
+  0%{
+    opacity: 1;
+    transform: rotate(0deg);
+  }
+  25%{
+    opacity: 1;
+    transform: rotate(180deg);
+  }
+  50%{
+    transform: rotate(360deg);
+    opacity: 0.75;
+  }
+  75%{
+    transform: rotate(540deg);
+    opacity: 0.5;
+  }
+  100%{
+    transform: rotate(720deg);
+    opacity: 0;
+  }
 }

@@ -2,10 +2,15 @@ import React from 'react'
 
 const dock = () => {
   const scrollTo = (id) => {
+    const offset = 50;
     if (id === 'top') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
-      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+      const element = document.getElementById(id);
+      if (element) {
+        const elementPosition = element.offsetTop - offset; // Ajuste del offset
+        window.scrollTo({ top: elementPosition, behavior: 'smooth' });
+      }
     }
   };
 /** 

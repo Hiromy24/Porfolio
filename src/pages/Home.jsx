@@ -2,16 +2,16 @@ import React from 'react'
 import AboutMe from './AboutMe'
 import Projects from './Projects'
 import Dock from '../components/Dock'
-/*
+
 import Loader from '../components/Loader'
 import Room2 from '../models/Room2'
 import { Canvas } from '@react-three/fiber'
 import { Suspense } from 'react'
 import { OrbitControls } from '@react-three/drei'
-*/
+
 const Home = () => {
-/*
   const adjustRoomForScreenSize = () => {
+  
     let screenScale = null; 
     let screenPosition = [5, 0, -0.8];
     let rotation = [0,4.702, 0];
@@ -24,12 +24,11 @@ const Home = () => {
     return [screenScale, screenPosition, rotation ]
   }
   const [RoomScale, RoomPosition, rotation] = adjustRoomForScreenSize();
-*/
+
   return (
-    <main id = 'home' className=" wrapper mt-8 ">
-{/**  
-      <section className='system-box w-[90%] h-[40vw] mx-auto mt-[8rem] min-h-fit '>
-        <h1 className='system-box-header relative bg-green-hir px-2 max-w-fit top-[-0.8rem] left-2 max-h-fit'>Home</h1>
+    <main id = 'home' className=" wrapper flex flex-col mt-8 space-y-8 ">
+
+      <section className='system-box aspect-video max-h-[80vh] system-box-header after:content-["home"] after:absolute after:top-[80px] after:ml-4  '>
         <Canvas 
         className="bg-transparent "
         camera={{near:0.1, far:300} }
@@ -73,7 +72,11 @@ const Home = () => {
                     />
           </Suspense>
         </Canvas>
-      </section>*/}
+      </section>
+      
+      <a id='down-arrow' href='#aboutMe' className='self-center p-4 fa-solid fa-arrow-right rotate-90 text-center rounded-full bg-green-hir2 animate-pulse ' 
+        onClick={(e)=>{
+          e.currentTarget.classList.add("fade")}}></a>
       <AboutMe/>
       <Projects/>
       <Dock/>
