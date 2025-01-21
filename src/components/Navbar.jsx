@@ -1,5 +1,6 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom'
+import { scrollTo } from './Tools';
 function openMenu(){
   document.getElementById("menusection").classList.toggle("show");
 };
@@ -30,26 +31,17 @@ const Navbar = () => {
             <h1 className='text-end'>Menu</h1>
             <ul id='menu-button-ul'>
               <li>
-                <a href="#home">
-                <p>Inicio</p>
-                <span className='fa-solid fa-home'></span>
-                </a>
+                <button className='w-full'  onClick= {() => scrollTo('home')}> <p>Inicio</p><span className='fa-solid fa-home'></span> </button>
               </li>
               <li>
-                <a href="#aboutMe">
-                AboutMe
-                </a>
+              <button className='w-full' onClick= {() => scrollTo('aboutMe')}> <p>AboutMe</p><span className='fa-solid fa-home' ></span> </button>
               </li>
               <li>  
-                <a href="#projects">
-                  Proyectos
-                </a>
+              <button className='w-full' onClick= {() => scrollTo('projects')}> <p>Proyectos</p><span className='fa-solid fa-home' ></span> </button>
               </li>
             </ul>
           </section>
         </div>
-        
-
       </div>
   )
 }

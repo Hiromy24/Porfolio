@@ -16,6 +16,7 @@ html {
   --c-green: #8EB486;
   --c-dark-brown: #1a1514;
   --c-light-brown: #997C70;
+  font-display: swap;
 }
 
 body {
@@ -84,7 +85,7 @@ body {
   #menu-button-ul{
     @apply f-col gap-2;
   }
-  #menu-button-ul a{
+  #menu-button-ul button{
     @apply p-2 rounded-sm flex justify-between items-center text-base;
     background-color: var(--c-light-brown);
   }

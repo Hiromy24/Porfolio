@@ -8,7 +8,7 @@ import Room2 from '../models/Room2'
 import { Canvas } from '@react-three/fiber'
 import { Suspense } from 'react'
 import { OrbitControls } from '@react-three/drei'
-
+import { scrollTo } from '../components/Tools'
 const Home = () => {
   const adjustRoomForScreenSize = () => {
   
@@ -26,7 +26,7 @@ const Home = () => {
   const [RoomScale, RoomPosition, rotation] = adjustRoomForScreenSize();
 
   return (
-    <main id = 'home' className=" wrapper flex flex-col mt-8 space-y-8 ">
+    <main id = 'home' className=" wrapper flex flex-col py-24 space-y-8 ">
 
       <section className='system-box aspect-video max-h-[80vh] system-box-header after:content-["home"] after:absolute after:top-[80px] after:ml-4  '>
         <Canvas 
@@ -74,9 +74,11 @@ const Home = () => {
         </Canvas>
       </section>
       
-      <a id='down-arrow' href='#aboutMe' className='self-center p-4 fa-solid fa-arrow-right rotate-90 text-center rounded-full bg-green-hir2 animate-pulse ' 
-        onClick={(e)=>{
-          e.currentTarget.classList.add("fade")}}></a>
+      <button id='down-arrow'  className='self-center p-4 fa-solid fa-arrow-right rotate-90 text-center rounded-full bg-green-hir2 animate-pulse ' 
+        onClick={(e) => {
+          scrollTo('aboutMe');
+          e.currentTarget.classList.add('fade');}}
+          ></button>
       <AboutMe/>
       <Projects/>
       <Dock/>
