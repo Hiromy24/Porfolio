@@ -28,6 +28,46 @@
       "categories": ["frontend", "backend"],
       "toolsIcons": ["java", "aws"],
       "github": "https://github.com/Hiromy24/PPTGame"
+    },
+    {
+      "id": 4,
+      "src": "src/assets/img/cinemagic.webp",
+      "alt": "CineMagic",
+      "name": "CineMagic",
+      "description": "Plataforma web informativa de películas.",
+      "categories": ["frontend"],
+      "toolsIcons": ["html", "css", "js"],
+      "github": "https://github.com/exluyt/CineMagic"
+    },
+    {
+      "id": 5,
+      "src": "src/assets/img/cinemagic.webp",
+      "alt": "PPT_Game",
+      "name": "PPT_Game",
+      "description": "Juego de piedra papel o tijera, con matchmaking manejado desde una maquina virtual.",
+      "categories": ["frontend", "backend"],
+      "toolsIcons": ["java", "aws"],
+      "github": "https://github.com/Hiromy24/PPTGame"
+    },
+    {
+      "id": 6,
+      "src": "src/assets/img/cinemagic.webp",
+      "alt": "CineMagic",
+      "name": "CineMagic",
+      "description": "Plataforma web informativa de películas.",
+      "categories": ["frontend"],
+      "toolsIcons": ["html", "css", "js"],
+      "github": "https://github.com/exluyt/CineMagic"
+    },
+    {
+      "id": 7,
+      "src": "src/assets/img/cinemagic.webp",
+      "alt": "PPT_Game",
+      "name": "PPT_Game",
+      "description": "Juego de piedra papel o tijera, con matchmaking manejado desde una maquina virtual.",
+      "categories": ["frontend", "backend"],
+      "toolsIcons": ["java", "aws"],
+      "github": "https://github.com/Hiromy24/PPTGame"
     }
   ] 
   
