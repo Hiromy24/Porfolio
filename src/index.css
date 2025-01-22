@@ -89,9 +89,10 @@ body {
     @apply p-2 rounded-sm flex justify-between items-center text-base;
     background-color: var(--c-light-brown);
   }
-  .system-box-header::after{
-    @apply absolute translate-y-[-55px] ml-2 px-1 select-none;
-    background-color: var(--c-system);
+  .system-box-header::before{
+    @apply absolute ml-2 px-1 select-none -translate-y-3   ;
+
+    background-color: var(--c-dark-brown);
     color: var(--c-system-header);
   }
 }

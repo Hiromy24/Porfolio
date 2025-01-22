@@ -2,10 +2,10 @@ import React from 'react'
 
 const AboutMe = () => {
   return (
-    <section id='aboutMe' className="f-col relative lg:flex-row scroll-m-4 ">
+    <section id='aboutMe' className=" system-box system-box-header before:content-['descripcion'] scroll-m-4 ">
 
       <div className='flex flex-col flex-1'>
-        <section  className='system-box md:flex   py-10 md:h-[70vh] md:px-4 md:py-0 justify-between system-box-header   after:content-["descripcion"] after:absolute after:top-[-10px] '>
+        <section  className=' md:flex    md:h-[70vh] md:px-4 justify-between   '>
           <section className= 'flex gap-4 mx-6'>
 
             <section className=' f-col md:w-[65%] h-[100%] pt-3  self-center justify-center gap-y-20  '>
@@ -25,7 +25,7 @@ const AboutMe = () => {
             </section>  
 
             <section className='flex w-[35%] self-center justify-center'>
-              <img src="/src/assets/img/henryIllescas.jpg" alt="" className='rounded-full  '/>
+              <img src="/src/assets/img/henryIllescas.webp" alt="" className='rounded-full  '/>
             </section>
 
           </section>

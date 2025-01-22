@@ -3,7 +3,7 @@ import { useState, useMemo } from 'react';
 
 const getUniqueTechnologies = (projects) => {
   const allTechnologies = projects.flatMap((project) => project.toolsIcons);
-  return [...new Set(allTechnologies)]; // Filtra tecnologías únicas
+  return [...new Set(allTechnologies)]; 
 };
 
 const useFilteredProjects = (projects) => {

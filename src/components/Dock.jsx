@@ -1,5 +1,5 @@
 import React from 'react'
-import { scrollTo } from './Tools'
+import { scrollTo } from '../util/Tools'
 const dock = () => {
 /** 
  * 

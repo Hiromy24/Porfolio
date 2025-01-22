@@ -21,7 +21,7 @@
     },
     {
       "id": 3,
-      "src": "src/assets/img/cinemagic.webp",
+      "src": "src/assets/img/PPTGame.webp",
       "alt": "PPT_Game",
       "name": "PPT_Game",
       "description": "Juego de piedra papel o tijera, con matchmaking manejado desde una maquina virtual.",
@@ -31,27 +31,17 @@
     },
     {
       "id": 4,
-      "src": "src/assets/img/cinemagic.webp",
-      "alt": "CineMagic",
-      "name": "CineMagic",
-      "description": "Plataforma web informativa de películas.",
-      "categories": ["frontend"],
-      "toolsIcons": ["html", "css", "js"],
-      "github": "https://github.com/exluyt/CineMagic"
+      "src": "src/assets/img/rutaSinBaches.webp",
+      "alt": "RutaSinBaches",
+      "name": "RutaSinBaches",
+      "description": "Aplicación para la gestión y reporte de problemas urbanos con respuesta ágil.",
+      "categories": ["frontend", "backend"],
+      "toolsIcons": ["java", "aws", "mysql"],
+      "github": "https://github.com/Hiromy24/RutaSinBaches"
     },
     {
       "id": 5,
       "src": "src/assets/img/cinemagic.webp",
-      "alt": "PPT_Game",
-      "name": "PPT_Game",
-      "description": "Juego de piedra papel o tijera, con matchmaking manejado desde una maquina virtual.",
-      "categories": ["frontend", "backend"],
-      "toolsIcons": ["java", "aws"],
-      "github": "https://github.com/Hiromy24/PPTGame"
-    },
-    {
-      "id": 6,
-      "src": "src/assets/img/cinemagic.webp",
       "alt": "CineMagic",
       "name": "CineMagic",
       "description": "Plataforma web informativa de películas.",
@@ -60,8 +50,8 @@
       "github": "https://github.com/exluyt/CineMagic"
     },
     {
-      "id": 7,
-      "src": "src/assets/img/cinemagic.webp",
+      "id": 6,
+      "src": "src/assets/img/PPTGame.webp",
       "alt": "PPT_Game",
       "name": "PPT_Game",
       "description": "Juego de piedra papel o tijera, con matchmaking manejado desde una maquina virtual.",
@@ -69,5 +59,7 @@
       "toolsIcons": ["java", "aws"],
       "github": "https://github.com/Hiromy24/PPTGame"
     }
+
+
   ] 
   

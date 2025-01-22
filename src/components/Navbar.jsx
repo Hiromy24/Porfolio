@@ -1,6 +1,6 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom'
-import { scrollTo } from './Tools';
+import { scrollTo } from '../util/Tools';
 function openMenu(){
   document.getElementById("menusection").classList.toggle("show");
 };

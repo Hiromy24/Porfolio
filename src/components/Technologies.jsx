@@ -1,5 +1,5 @@
 import React from 'react'
-import useToggleVisibility from './useToggleVisibility';
+import useToggleVisibility from '../util/useToggleVisibility';
 import { FaJava, FaAws, FaDatabase, FaCss3, FaJs, FaHtml5 } from 'react-icons/fa';
 
 const iconMapping = {
@@ -22,48 +22,41 @@ const Technologies = ({
     uniqueTechnologies,
  }) => {
     const { toggleVisibility, isVisible } = useToggleVisibility();
+    const toggleTechnology = (tech) => {
+      setSelectedTechnologies((prev) =>
+        prev.includes(tech) ? prev.filter((t) => t !== tech) : [...prev, tech]
+      );
+    };
 
     const handleSearch = (e) => {
         setSearchQuery(e.target.value.toLowerCase());
       };
-      const categoryFilter = (category) => {
-        if (category === activeCategory) {
-          setActiveCategory('all');
-        } else {
-          setActiveCategory(category);
-        }
-      };
-      function openMenu(id){
-        document.getElementById(id).classList.toggle("show");
-      }
-      const toggleTechnology = (tech) => {
-        setSelectedTechnologies((prev) =>
-          prev.includes(tech) ? prev.filter((t) => t !== tech) : [...prev, tech]
-        );
-      };
-  return (
-    <section className={`system-box flex self-end rounded  p-2 system-box-header after:content-["tecnologicas"]  after:translate-y-[-20px] ${activeCategory !== 'all'?'filter-box-active':''}`}>
-        <input type='text' className='  border-none bg-transparent system-font outline-none' placeholder='Buscar' onInput={handleSearch} value={searchQuery}></input>
 
+  return (
+    <section className={`w-full  sm:w-auto system-box  self-end rounded system-box-header before:content-["tecnologias"]  ] ${activeCategory !== 'all'?'filter-box-active':''}`}>
+      <section className='flex my-2'>
+        <input type='text' className='  border-none bg-transparent system-font outline-none' placeholder='Buscar' onInput={handleSearch} value={searchQuery}></input>
         <button className=' fa-solid fa-chevron-up' onClick={() => toggleVisibility('tecnIcons')}></button>
-        <section id='tecnIcons' className={`absolute system-box w-80 py-10 bg-green-hir z-50 -translate-y-2 -translate-x-2 -top-10 space-x-2 ${isVisible('tecnIcons') ? '' : 'hidden'}`}>
+        <section id='tecnIcons' className={`system-box  absolute grid grid-rows-2 grid-flow-col gap-x-4 px-2 pt-1  bg-green-hir z-50 -translate-y-2 -translate-x-2 -top-10 space-x-2 ${isVisible('tecnIcons') ? '' : 'hidden'}`}>
+
         {uniqueTechnologies.map((tech) => (
           <button
-            key={tech}
-            className={`btn text-center ${selectedTechnologies.includes(tech) ? 'filter-active' : ''}`}
-            onClick={() => toggleTechnology(tech)}
-            >
-            {iconMapping[tech]}
-            {tech}
+          key={tech}
+          className={`btn text-lg flex flex-col items-center min-w-10 ${selectedTechnologies.includes(tech) ? 'filter-active' : ''}`}
+          onClick={() => toggleTechnology(tech)}
+          >
+            <span className='text-2xl'>{iconMapping[tech]} </span>
+            <p> {tech} </p>
           </button>
         ))}
         </section>  
-        <ul className="flex gap-3 max-w-fit  px-3 font-bold items-center justify-center rounded-lg">
+        <ul className=" gap-3 hidden sm:flex max-w-fit  px-3 font-bold items-center justify-center rounded-lg">
             <li className={`btn p-1 ${activeCategory === "frontend" ? "filter-active" : ""}`}
-                onClick={() => categoryFilter("frontend")}>Frontend</li>
+                onClick={() => setActiveCategory((prev) => (prev === "frontend" ? "all" : "frontend"))}>Frontend</li>
             <li className={`btn p-1 ${activeCategory === "backend" ? "filter-active" : ""}`}
-                onClick={() => categoryFilter("backend")}>Backend</li>
+                onClick={() => setActiveCategory((prev) => (prev === "backend" ? "all" : "backend"))}>Backend</li>
         </ul>
+      </section>
   </section>
   )
 }
