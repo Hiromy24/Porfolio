@@ -11,9 +11,8 @@ html {
   --c-system-header: #c5c4c4;
   --c-bg-about: #272529 ;
   --c-gray-grid: #ffffff31;
-
   --c-light-beige: #FDF7F4;
-  --c-green: #8EB486;
+  --c-green: #57904c;
   --c-dark-brown: #1a1514;
   --c-light-brown: #997C70;
   font-display: swap;
@@ -35,7 +34,6 @@ body {
     @apply p-2 border-none ;
     background-color: var(--c-light-brown);    
   }
-
   .f-col {
     @apply flex flex-col;
   }
@@ -60,7 +58,7 @@ body {
   }
   .btn {
     transition: all 0.3s;
-    @apply  rounded-[0.25rem] 
+    @apply  rounded-[0.25rem]
   }
   .btn:hover{
     transition: all 0.3s;
@@ -95,15 +93,39 @@ body {
     background-color: var(--c-dark-brown);
     color: var(--c-system-header);
   }
+  #experienceContainer article{
+    @apply flex flex-col;
+  }
+  #experienceContainer article h1{
+    @apply flex items-center justify-center text-center mb-4 text-green-hir h1-clamp-sm flex-1 ;
+  }
+  #experienceContainer article p{
+    @apply p-clamp-sm ;
+  }
+  #experienceContainer article p:last-child{
+    @apply text-right;
+  }
+  #experienceContainer article p span{
+    @apply text-green-hir;
+  }
+  a{
+    @apply bg-green-hir2 shadow-card shadow-green-800 font-bold;
+  }
 }
 .show{
   display: block !important;
 }
-.system-header{
+.h1-clamp{
   font-size:clamp(1.2rem, 2.5vw, 3rem); ;
 }
-.text-p-clamp{
+.h1-clamp-sm{
+  font-size: clamp(1rem,1.2vw, 2rem);
+}
+.p-clamp{
   font-size:clamp(0.8rem, 1.2vw, 1.3rem);
+}
+.p-clamp-sm{
+  font-size: clamp(0.6rem, 1vw, 1rem);
 }
 .text-green-hir{
   color: var(--c-green);

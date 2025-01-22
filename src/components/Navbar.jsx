@@ -16,7 +16,7 @@ const Navbar = () => {
   return (
       <div className='header '>
         <header >
-          <NavLink to="/" className="flex items-center gap-5"> 
+          <NavLink to="/" className="flex items-center gap-5 bg-transparent shadow-none"> 
           <p className="w-10 h-10 rounded-lg items-center justify-center flex text-xl font-bold shadow-md text-green-hir bg-white">HI</p>
           <section className=" w-56 h-14  flex flex-col font-bold ">
             <p className="text-green-hir text-2xl">Henry Illescas</p>

@@ -27,7 +27,6 @@ const Technologies = ({
         prev.includes(tech) ? prev.filter((t) => t !== tech) : [...prev, tech]
       );
     };
-
     const handleSearch = (e) => {
         setSearchQuery(e.target.value.toLowerCase());
       };
@@ -35,7 +34,7 @@ const Technologies = ({
   return (
     <section className={`w-full  sm:w-auto system-box  self-end rounded system-box-header before:content-["tecnologias"]  ] ${activeCategory !== 'all'?'filter-box-active':''}`}>
       <section className='flex my-2'>
-        <input type='text' className='  border-none bg-transparent system-font outline-none' placeholder='Buscar' onInput={handleSearch} value={searchQuery}></input>
+        <input type='text' className='ml-2  border-none bg-transparent system-font outline-none' placeholder='Buscar' onInput={handleSearch} value={searchQuery}></input>
         <button className=' fa-solid fa-chevron-up' onClick={() => toggleVisibility('tecnIcons')}></button>
         <section id='tecnIcons' className={`system-box  absolute grid grid-rows-2 grid-flow-col gap-x-4 px-2 pt-1  bg-green-hir z-50 -translate-y-2 -translate-x-2 -top-10 space-x-2 ${isVisible('tecnIcons') ? '' : 'hidden'}`}>
 
