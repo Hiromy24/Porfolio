@@ -27,7 +27,6 @@ body {
 .no-text-cursor{
   cursor: default;
 }
-
 @layer utilities {
   .btn-w-bg{
     @apply p-2 border-none ;
