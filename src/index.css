@@ -108,7 +108,7 @@ body {
   #experienceContainer article p span{
     @apply text-green-hir;
   }
-  a{
+  .a-style{
     @apply bg-green-hir2 shadow-card shadow-green-800 font-bold;
   }
 }

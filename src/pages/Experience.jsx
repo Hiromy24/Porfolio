@@ -5,9 +5,11 @@ const Experience = () => {
         <section className=" wrapper system-box system-box-header before:content-['experiencia'] relative">
             <section id="experienceContainer" className='flex items-stretch my-8 mx-4 p-4 justify-center gap-10 '>
                 <article >
-                    <h1 >Grado superior en desarollo de aplicaciones multiplataforma</h1>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae alias unde dolores, consectetur quam corporis perspiciatis, iste sapiente ipsam velit quas molestias sunt, nulla praesentium recusandae voluptates iusto accusamus saepe!</p>
-                    <p>2023<span>-</span>2025</p>
+                    <h1 className='' >
+                        Tecnico superior en desarollo de aplicaciones multiplataforma-UEM
+                    </h1>
+                    <p>Constantemente ampliando mis conocimientos en la <a href='https://universidadeuropea.com/' target='_blank' className='underline underline-offset-4 text-green-hir'>Universidad Europea de Madrid</a> en el area de programacion Backend y Frontend en diversas tecnologias tales como Java, Python, Swift, Html, Css, bases de datos SQL y frameworks como Hibernate y JPA.</p>
+                    <p>2023<span>-</span>Actualidad</p>
                 </article>
                 <div className='border my-4 rounded-full'></div>
                 <article>

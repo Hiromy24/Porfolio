@@ -31,7 +31,7 @@ const Project = ({project}) => {
                 ))}
               </section >
               <section className='flex mt-2 self-center'>
-                <a href={project.github} target='_blank' className='btn flex max-h-fit gap-2 px-2 items-center justify-center'> Codigo <span className='fa-brands fa-github text-4xl'></span></a>
+                <a href={project.github} target='_blank' className='a-style btn flex max-h-fit gap-2 px-2 items-center justify-center'> Codigo <span className='fa-brands fa-github text-4xl'></span></a>
 
               </section>
             </section>

@@ -18,8 +18,8 @@ const AboutMe = () => {
                 </p>
               </section>
               <section className='flex justify-center gap-20'>
-                <a href="" className='system-box-nh text-center min-w-28  px-1 py-2'>Contactame </a>
-                <a href="" className='system-box-nh text-center min-w-28  px-1 py-2'>Ver CV</a>
+                <a href="" className='a-style system-box-nh text-center min-w-28  px-1 py-2'>Contactame </a>
+                <a href="" className='a-style system-box-nh text-center min-w-28  px-1 py-2'>Ver CV</a>
               </section>
 
             </section>  
