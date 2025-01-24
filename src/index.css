@@ -40,14 +40,6 @@ body {
   .wrapper{
     @apply container max-w-[80%]  md:max-w-[750px] lg:max-w-[860px] xl:max-w-[1140px] 2xl:max-w-[1440px] mx-auto  ;
   }
-  .max-container {
-    @apply max-w-5xl mx-auto sm:p-16 pb-12 !pt-[126px] px-8 min-h-[calc(100vh-80px)];
-  }
-
-  .head-text {
-    @apply sm:text-5xl text-3xl font-semibold sm:leading-snug font-poppins;
-  }
- 
 
   .input {
     @apply bg-white border border-gray-200 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 mt-2.5 font-normal shadow-card;
@@ -112,6 +104,7 @@ body {
     @apply bg-green-hir2 shadow-card shadow-green-800 font-bold;
   }
 }
+
 .show{
   display: block !important;
 }
@@ -122,15 +115,16 @@ body {
   font-size: clamp(1rem,1.2vw, 2rem);
 }
 .p-clamp{
-  font-size:clamp(0.8rem, 1.2vw, 1.3rem);
+  font-size:clamp(0.7rem, 1.2vw, 1.3rem);
 }
 .p-clamp-sm{
   font-size: clamp(0.6rem, 1vw, 1rem);
 }
+
 .text-green-hir{
   color: var(--c-green);
 }
-.bg-green-hir{
+.bg-system{
   background-color: var(--c-dark-brown);
 }
 .bg-green-hir2{
@@ -251,5 +245,25 @@ body {
   100%{
     transform: rotate(720deg);
     opacity: 0;
+  }
+}
+
+.fadeIn{
+  opacity: 1;
+  animation: fadeInAnim 0.4s ease-out ;
+  
+}
+@keyframes fadeInAnim {
+  0%{
+    opacity: 0;
+    transform: translateY(1.75rem) ;
+  }
+  25%{
+    opacity: 0.15;
+    transform: translateY(0.75rem) ;
+  }
+  100%{
+    opacity: 1;
+    transform: translateY(0rem) ;
   }
 }

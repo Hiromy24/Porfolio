@@ -1,9 +1,35 @@
 import React from 'react'
+import { useRef, useEffect } from 'react';
+
 
 const Experience = () => {
-  return (
-        <section className=" wrapper system-box system-box-header before:content-['experiencia'] relative">
-            <section id="experienceContainer" className='flex items-stretch my-8 mx-4 p-4 justify-center gap-10 '>
+        const containerRef = useRef(null);
+      
+        useEffect(() => {
+          const observer = new IntersectionObserver(
+            ([entry]) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("fadeIn");
+                entry.target.classList.remove("invisible");
+              }
+            },
+            { threshold: 0.75 } 
+          );
+      
+          if (containerRef.current) {
+            observer.observe(containerRef.current);
+          }
+      
+          return () => {
+            if (containerRef.current) {
+              observer.unobserve(containerRef.current);
+            }
+          };
+        }, []);
+    return (
+    
+        <section className=" system-box system-box-header before:content-['experiencia'] relative">
+            <section id="experienceContainer" ref={containerRef} className='flex flex-col md:flex-row items-stretch my-8 mx-4 p-4 justify-center gap-10 invisible   '>
                 <article >
                     <h1 className='' >
                         Tecnico superior en desarollo de aplicaciones multiplataforma-UEM
@@ -28,5 +54,4 @@ const Experience = () => {
         </section>
     )
 }
-
 export default Experience

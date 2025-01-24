@@ -1,7 +1,7 @@
 [
     {
       "id": 1,
-      "src": "src/assets/img/rutaSinBaches.webp",
+      "src": "/assets/img/rutaSinBaches.webp",
       "alt": "RutaSinBaches",
       "name": "RutaSinBaches",
       "description": "Aplicación para la gestión y reporte de problemas urbanos con respuesta ágil.",
@@ -11,7 +11,7 @@
     },
     {
       "id": 2,
-      "src": "src/assets/img/cinemagic.webp",
+      "src": "/assets/img/cineMagic.webp",
       "alt": "CineMagic",
       "name": "CineMagic",
       "description": "Plataforma web informativa de películas.",
@@ -21,7 +21,7 @@
     },
     {
       "id": 3,
-      "src": "src/assets/img/PPTGame.webp",
+      "src": "/assets/img/pptGame.webp",
       "alt": "PPT_Game",
       "name": "PPT_Game",
       "description": "Juego de piedra papel o tijera, con matchmaking manejado desde una maquina virtual.",
@@ -31,7 +31,7 @@
     },
     {
       "id": 4,
-      "src": "src/assets/img/rutaSinBaches.webp",
+      "src": "/assets/img/rutaSinBaches.webp",
       "alt": "RutaSinBaches",
       "name": "RutaSinBaches",
       "description": "Aplicación para la gestión y reporte de problemas urbanos con respuesta ágil.",
@@ -41,7 +41,7 @@
     },
     {
       "id": 5,
-      "src": "src/assets/img/cinemagic.webp",
+      "src": "/assets/img/cineMagic.webp",
       "alt": "CineMagic",
       "name": "CineMagic",
       "description": "Plataforma web informativa de películas.",
@@ -51,7 +51,7 @@
     },
     {
       "id": 6,
-      "src": "src/assets/img/PPTGame.webp",
+      "src": "/assets/img/pptGame.webp",
       "alt": "PPT_Game",
       "name": "PPT_Game",
       "description": "Juego de piedra papel o tijera, con matchmaking manejado desde una maquina virtual.",

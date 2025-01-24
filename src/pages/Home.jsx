@@ -2,34 +2,34 @@ import React from 'react'
 import AboutMe from './AboutMe'
 import Projects from './Projects'
 import Dock from '../components/Dock'
-
 import Experience from './Experience'
-import Loader from '../components/Loader'
-import Room2 from '../models/Room2'
-import { Canvas } from '@react-three/fiber'
-import { Suspense } from 'react'
-import { OrbitControls } from '@react-three/drei'
-import { scrollTo } from '../util/Tools'
-const Home = () => {
-  const adjustRoomForScreenSize = () => {
-  
-    let screenScale = null; 
-    let screenPosition = [5, 0, -0.8];
-    let rotation = [0,4.702, 0];
 
-    if (window.innerWidth < 768) {
-      screenScale = [0.9, 0.9, 0.9];
-    } else {
-      screenScale = [1, 1, 1];
-    }
-    return [screenScale, screenPosition, rotation ]
-  }
-  const [RoomScale, RoomPosition, rotation] = adjustRoomForScreenSize();
+//import Loader from '../components/Loader'
+//import Room2 from '../models/Room2'
+//import { Canvas } from '@react-three/fiber'
+//import { Suspense } from 'react'
+//import { OrbitControls } from '@react-three/drei'
+//import { scrollTo } from '../util/Tools'
+const Home = () => {
+//  const adjustRoomForScreenSize = () => {
+//  
+//    let screenScale = null; 
+//    let screenPosition = [5, 0, -0.8];
+//    let rotation = [0,4.702, 0];
+//
+//    if (window.innerWidth < 768) {
+//      screenScale = [0.9, 0.9, 0.9];
+//    } else {
+//      screenScale = [1, 1, 1];
+//    }
+//    return [screenScale, screenPosition, rotation ]
+//  }
+//  const [RoomScale, RoomPosition, rotation] = adjustRoomForScreenSize();
 
   return (
-    <main id = 'home' className=" wrapper flex flex-col py-24 space-y-8 ">
-  
-    {/*  <section className='system-box aspect-video max-h-[80vh] system-box-header after:content-["home"] after:absolute after:top-[80px] after:ml-4  '>
+    <main id = 'home' className="wrapper flex flex-col py-24 space-y-8 ">
+{/* 
+  <section className='system-box aspect-video max-h-[80vh] system-box-header after:content-["home"] after:absolute after:top-[80px] after:ml-4  '>
         <Canvas 
         className="bg-transparent "
         camera={{near:0.1, far:300} }
@@ -82,7 +82,7 @@ const Home = () => {
           scrollTo('aboutMe');
           e.currentTarget.classList.add('fade');}}
           ></button>
-        */}
+          */}  
       <AboutMe/>
       <Experience/>
       <Projects/>
