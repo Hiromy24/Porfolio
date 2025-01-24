@@ -4,7 +4,6 @@ import { useRef, useEffect } from 'react';
 
 const Experience = () => {
         const containerRef = useRef(null);
-      
         useEffect(() => {
           const observer = new IntersectionObserver(
             ([entry]) => {
@@ -29,7 +28,7 @@ const Experience = () => {
     return (
     
         <section className=" system-box system-box-header before:content-['experiencia'] relative">
-            <section id="experienceContainer" ref={containerRef} className='flex flex-col md:flex-row items-stretch my-8 mx-4 p-4 justify-center gap-10 invisible   '>
+            <section id="experienceContainer" ref={containerRef} className='flex flex-col md:flex-row items-stretch my-8 mx-1 md:mx-4 p-4 justify-center gap-10 invisible   '>
                 <article >
                     <h1 className='' >
                         Tecnico superior en desarollo de aplicaciones multiplataforma-UEM

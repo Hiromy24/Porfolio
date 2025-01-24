@@ -20,7 +20,6 @@ const Projects = () => {
   return (
     <section id='projects' className="f-col lg:flex-row relative mt-8 ">
       <div className="f-col flex-1 ">
-        <h1 className=" text-4xl shadow-frontend no-text-cursor self-center">Mis Proyectos</h1>
 
         <Technologies 
           activeCategory={activeCategory}

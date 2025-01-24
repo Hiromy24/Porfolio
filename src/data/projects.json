@@ -28,38 +28,6 @@
       "categories": ["frontend", "backend"],
       "toolsIcons": ["java", "aws"],
       "github": "https://github.com/Hiromy24/PPTGame"
-    },
-    {
-      "id": 4,
-      "src": "/assets/img/rutaSinBaches.webp",
-      "alt": "RutaSinBaches",
-      "name": "RutaSinBaches",
-      "description": "Aplicación para la gestión y reporte de problemas urbanos con respuesta ágil.",
-      "categories": ["frontend", "backend"],
-      "toolsIcons": ["java", "aws", "mysql"],
-      "github": "https://github.com/Hiromy24/RutaSinBaches"
-    },
-    {
-      "id": 5,
-      "src": "/assets/img/cineMagic.webp",
-      "alt": "CineMagic",
-      "name": "CineMagic",
-      "description": "Plataforma web informativa de películas.",
-      "categories": ["frontend"],
-      "toolsIcons": ["html", "css", "js"],
-      "github": "https://github.com/exluyt/CineMagic"
-    },
-    {
-      "id": 6,
-      "src": "/assets/img/pptGame.webp",
-      "alt": "PPT_Game",
-      "name": "PPT_Game",
-      "description": "Juego de piedra papel o tijera, con matchmaking manejado desde una maquina virtual.",
-      "categories": ["frontend", "backend"],
-      "toolsIcons": ["java", "aws"],
-      "github": "https://github.com/Hiromy24/PPTGame"
     }
-
-
   ] 
   

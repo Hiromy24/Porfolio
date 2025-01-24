@@ -6,7 +6,7 @@ const AboutMe = () => {
 
       <div className='flex flex-col flex-1'>
         <section  className=' md:flex my-20  md:my-40   md:px-4 justify-between   '>
-          <section className= 'flex  flex-col-reverse md:flex-row gap:2 md:gap-4 mx-3 sm:mx-6 '>
+          <section className= 'flex  flex-col-reverse md:flex-row gap-2 md:gap-4 mx-3 sm:mx-6 '>
 
             <section className=' f-col w-full md:w-[65%] h-[100%] pt-3  self-center justify-center gap-8 md:gap-y-20  '>
               <section >
@@ -17,9 +17,9 @@ const AboutMe = () => {
                 grado superior en desarrollo de aplicaciones multiplataforma.
                 </p>
               </section>
-              <section className='flex justify-center gap-20'>
-                <a href="" className='a-style system-box-nh text-center min-w-28  px-1 py-2'>Contactame </a>
-                <a href="" className='a-style system-box-nh text-center min-w-28  px-1 py-2'>Ver CV</a>
+              <section className='flex justify-center gap-20 '>
+                <a href="" className='a-style system-box-nh text-center px-1 py-2 flex-1 max-w-40 '>Contactame </a>
+                <a href="/assets/files/henryIllescas-CV.pdf" target='_blank' className='a-style system-box-nh text-center px-1 py-2 flex-1 max-w-40'>Ver CV</a>
               </section>
             </section>  
 
