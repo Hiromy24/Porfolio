@@ -16,7 +16,7 @@ const Project = ({project}) => {
         <section key={project.id} className="system-box gridSectionTheme font-poppins">
             <h3 className="system-box-header text-2xl relative inline-block top-[-1rem] bg-green-hir px-2"> {project.name} </h3>
             <section className=' items-center justify-center flex flex-col'>
-              <img src= {project.src} alt={project.alt} className='rounded tooltip flex h-[240px] object-cover'/>
+              <img src= {project.src} alt={project.alt} className='rounded-sm tooltip flex h-[240px] object-cover'/>
               <span className='tooltip-text'>{project.alt}</span>
             </section>
             <p className='text-green-hir lg:min-h-18 md:min-h-24 '>{project.description}</p>

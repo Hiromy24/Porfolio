@@ -1,71 +1,115 @@
-@import url("https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=B612+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Cousine:ital,wght@0,400;0,700;1,400;1,700&family=Cutive+Mono&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fira+Code:wght@300..700&family=Fira+Mono:wght@400;500;700&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=M+PLUS+1+Code:wght@100..700&family=Nova+Mono&family=Overpass+Mono:wght@300..700&family=Oxygen+Mono&family=PT+Mono&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Share+Tech+Mono&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&family=Sono:wght@200..800&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Syne+Mono&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&family=VT323&family=Xanh+Mono:ital@0;1&display=swap");
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-html {
-  scroll-behavior: smooth;
-}
-:root {
-  --font-family: "JetBrains Mono", monospace;
-  --c-system: #1c1c1c;
-  --c-system-header: #c5c4c4;
-  --c-bg-about: #272529 ;
-  --c-gray-grid: #ffffff31;
-  --c-light-beige: #eedad1;
-  --c-green: #57904c;
-  --c-dark-brown: #1a1514;
-  --c-light-brown: #997C70;
-  font-display: swap;
+@import url('https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=B612+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Cousine:ital,wght@0,400;0,700;1,400;1,700&family=Cutive+Mono&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fira+Code:wght@300..700&family=Fira+Mono:wght@400;500;700&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=M+PLUS+1+Code:wght@100..700&family=Nova+Mono&family=Overpass+Mono:wght@300..700&family=Oxygen+Mono&family=PT+Mono&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Share+Tech+Mono&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&family=Sono:wght@200..800&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Syne+Mono&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&family=VT323&family=Xanh+Mono:ital@0;1&display=swap')
+layer(base);
+@import 'tailwindcss';
+
+@theme {
+  --color-gray-200: #d5dae1;
+
+  --color-black-500: #1d2235;
+  --color-black: #000;
+
+  --color-blue-500: #2b77e7;
+
+  --font-worksans: Work Sans, sans-serif;
+  --font-poppins: Poppins, sans-serif;
+
+  --shadow-card: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
 }
 
-body {
-  font-family: var(--font-family) ;
-  background-color: var(--c-dark-brown);
-  color: var(--c-light-beige);
+/*
+  The default border color has changed to `currentColor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
 }
 
-.no-text-cursor{
-  cursor: default;
+@utility btn-w-bg {
+  @apply p-2 border-none;
+  background-color: var(--c-light-brown);
 }
-@layer utilities {
-  .btn-w-bg{
-    @apply p-2 border-none ;
-    background-color: var(--c-light-brown);    
-  }
-  .f-col {
-    @apply flex flex-col;
-  }
-  .wrapper{
-    @apply container max-w-[80%]  md:max-w-[750px] lg:max-w-[860px] xl:max-w-[1140px] 2xl:max-w-[1440px] mx-auto  ;
-  }
-
-  .input {
-    @apply bg-white border border-gray-200 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 mt-2.5 font-normal shadow-card;
-  }
-
-  .textarea {
-    @apply block p-2.5 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-200 focus:ring-blue-500 focus:border-blue-500 mt-2.5 font-normal shadow-card;
-  }
-  .btn {
-    transition: all 0.3s;
-    @apply  rounded-[0.25rem]
-  }
-  .btn:hover{
+@utility f-col {
+  @apply flex flex-col;
+}
+@utility wrapper {
+  @apply container max-w-[80%]  md:max-w-[750px] lg:max-w-[860px] xl:max-w-[1140px] 2xl:max-w-[1440px] mx-auto;
+}
+@utility input {
+  @apply bg-white border border-gray-200 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 mt-2.5 font-normal shadow-card;
+}
+@utility textarea {
+  @apply block p-2.5 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-200 focus:ring-blue-500 focus:border-blue-500 mt-2.5 font-normal shadow-card;
+}
+@utility btn {
+  transition: all 0.3s;
+  @apply rounded-[0.25rem];
+  &:hover {
     transition: all 0.3s;
     background-color: var(--c-green);
   }
-  .dock-btn{
-    @apply hover:bg-gray-900 bg-gray-700 w-12 h-12 rounded-sm hover:text-gray-200
-  }
-  .header{
-    @apply flex w-full fixed border-b-2 items-center;
-    background-color: var(--c-dark-brown);
-    border-color: var(--c-green);
-    z-index: 9999
-  }
-  .header header{
+}
+@utility dock-btn {
+  @apply hover:bg-gray-900 bg-gray-700 w-12 h-12 rounded-xs hover:text-gray-200;
+}
+@utility header {
+  @apply flex w-full fixed border-b-2 items-center;
+  background-color: var(--c-dark-brown);
+  border-color: var(--c-green);
+  z-index: 9999;
+  & header {
     @apply wrapper flex justify-between;
   }
+}
+@utility system-box-header {
+  &::before {
+    @apply absolute ml-2 px-1 select-none -translate-y-3;
+
+    background-color: var(--c-dark-brown);
+    color: var(--c-system-header);
+  }
+}
+@utility a-style {
+  @apply bg-green-hir2 shadow-card shadow-green-800 font-bold;
+}
+
+@layer utilities {
+  html {
+    scroll-behavior: smooth;
+  }
+  :root {
+    --font-family: 'JetBrains Mono', monospace;
+    --c-system: #1c1c1c;
+    --c-system-header: #c5c4c4;
+    --c-bg-about: #272529;
+    --c-gray-grid: #ffffff31;
+    --c-light-beige: #eedad1;
+    --c-green: #57904c;
+    --c-dark-brown: #1a1514;
+    --c-light-brown: #997c70;
+    font-display: swap;
+  }
+
+  body {
+    font-family: var(--font-family);
+    background-color: var(--c-dark-brown);
+    color: var(--c-light-beige);
+  }
+
+  .no-text-cursor {
+    cursor: default;
+  }
+}
+@layer utilities {
   #menu section{
     display: none;
     background-color: var(--c-dark-brown)
@@ -74,14 +118,8 @@ body {
     @apply f-col gap-2;
   }
   #menu-button-ul button{
-    @apply p-2 rounded-sm flex justify-between items-center text-base;
+    @apply p-2 rounded-xs flex justify-between items-center text-base;
     background-color: var(--c-light-brown);
-  }
-  .system-box-header::before{
-    @apply absolute ml-2 px-1 select-none -translate-y-3   ;
-
-    background-color: var(--c-dark-brown);
-    color: var(--c-system-header);
   }
   #experienceContainer article{
     @apply flex flex-col;
@@ -97,9 +135,6 @@ body {
   }
   #experienceContainer article p span{
     @apply text-green-hir;
-  }
-  .a-style{
-    @apply bg-green-hir2 shadow-card shadow-green-800 font-bold;
   }
 }
 
