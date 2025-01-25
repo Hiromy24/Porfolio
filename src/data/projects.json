@@ -14,7 +14,7 @@
       "src": "/assets/img/cineMagic.webp",
       "alt": "CineMagic",
       "name": "CineMagic",
-      "description": "Plataforma web informativa de películas.",
+      "description": "Plataforma web informativa de películas con sistema de cuentas.",
       "categories": ["frontend"],
       "toolsIcons": ["html", "css", "js"],
       "github": "https://github.com/exluyt/CineMagic"
@@ -24,7 +24,7 @@
       "src": "/assets/img/pptGame.webp",
       "alt": "PPT_Game",
       "name": "PPT_Game",
-      "description": "Juego de piedra papel o tijera, con matchmaking manejado desde una maquina virtual.",
+      "description": "Juego de piedra papel o tijera, con matchmaking administrado desde una maquina virtual EC2.",
       "categories": ["frontend", "backend"],
       "toolsIcons": ["java", "aws"],
       "github": "https://github.com/Hiromy24/PPTGame"

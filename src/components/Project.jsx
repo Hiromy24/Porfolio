@@ -13,16 +13,16 @@ const iconMapping = {
 const Project = ({project}) => {
   return (
 
-        <section key={project.id} className="system-box gridSectionTheme font-poppins">
-            <h3 className="system-box-header text-2xl relative inline-block top-[-1rem] bg-green-hir px-2"> {project.name} </h3>
-            <section className=' items-center justify-center flex flex-col'>
-              <img src= {project.src} alt={project.alt} className='rounded tooltip flex h-[240px] object-cover'/>
+        <section key={project.id} className="system-box bg-system px-4 pb-2 f-col ">
+            <h1 className="system-box-header text-xl" >{project.name}</h1>
+            <section className=' items-center justify-center f-col mt-5 flex-1 mb-6  '>
+              <img src= {project.src} alt={project.alt} className='rounded-sm tooltip h-full object-cover  '/>
               <span className='tooltip-text'>{project.alt}</span>
             </section>
-            <p className='text-green-hir lg:min-h-18 md:min-h-24 '>{project.description}</p>
+            <p className='lg:min-h-18 md:min-h-24 '>{project.description}</p>
             <section className='flex justify-between'>
 
-              <section className='flex gap-2 mt-2 text-4xl  '>
+              <section className='flex gap-2 mt-2 text-4xl   '>
                 {project.toolsIcons.map((tool) => (
                   <div key={tool}>
                     {iconMapping[tool]}
@@ -31,7 +31,10 @@ const Project = ({project}) => {
                 ))}
               </section >
               <section className='flex mt-2 self-center'>
-                <a href={project.github} target='_blank' className='a-style btn flex max-h-fit gap-2 px-2 items-center justify-center'> Codigo <span className='fa-brands fa-github text-4xl'></span></a>
+                <a href={project.github} target='_blank' className='a-style rounded py-0.5 flex max-h-fit gap-2 px-2 items-center justify-center'>
+                <span className='fa-solid fa-arrow-up rotate-45'/> Codigo 
+                <span className='fa-brands fa-github text-4xl'>
+                  </span></a>
 
               </section>
             </section>

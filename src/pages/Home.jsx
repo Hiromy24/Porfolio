@@ -1,6 +1,7 @@
 import React from 'react'
 import AboutMe from './AboutMe'
 import Projects from './Projects'
+import Contact from './Contact'
 import Dock from '../components/Dock'
 import Experience from './Experience'
 
@@ -27,7 +28,7 @@ const Home = () => {
 //  const [RoomScale, RoomPosition, rotation] = adjustRoomForScreenSize();
 
   return (
-    <main id = 'home' className="wrapper flex flex-col py-24 space-y-8 ">
+    <main id = 'home' className="wrapper  flex flex-col py-24 space-y-8 transition-all ">
 {/* 
   <section className='system-box aspect-video max-h-[80vh] system-box-header after:content-["home"] after:absolute after:top-[80px] after:ml-4  '>
         <Canvas 
@@ -86,6 +87,11 @@ const Home = () => {
       <AboutMe/>
       <Experience/>
       <Projects/>
+      <button className=' absolute fa-solid fa-arrow-right translate-x-[92vw]  text-2xl rotate-180 a-style py-1 px-1.5   '
+        onClick={() => {document.getElementById("home").classList.remove("translate-x-[-100vw]")} }
+      ></button>
+
+      <Contact/>
       <Dock/>
     </main>
   )

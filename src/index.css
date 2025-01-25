@@ -1,107 +1,143 @@
-@import url("https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=B612+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Cousine:ital,wght@0,400;0,700;1,400;1,700&family=Cutive+Mono&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fira+Code:wght@300..700&family=Fira+Mono:wght@400;500;700&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=M+PLUS+1+Code:wght@100..700&family=Nova+Mono&family=Overpass+Mono:wght@300..700&family=Oxygen+Mono&family=PT+Mono&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Share+Tech+Mono&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&family=Sono:wght@200..800&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Syne+Mono&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&family=VT323&family=Xanh+Mono:ital@0;1&display=swap");
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-html {
-  scroll-behavior: smooth;
-}
-:root {
-  --font-family: "JetBrains Mono", monospace;
-  --c-system: #1c1c1c;
-  --c-system-header: #c5c4c4;
-  --c-bg-about: #272529 ;
-  --c-gray-grid: #ffffff31;
-  --c-light-beige: #eedad1;
-  --c-green: #57904c;
-  --c-dark-brown: #1a1514;
-  --c-light-brown: #997C70;
-  font-display: swap;
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=B612+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Cousine:ital,wght@0,400;0,700;1,400;1,700&family=Cutive+Mono&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fira+Code:wght@300..700&family=Fira+Mono:wght@400;500;700&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=M+PLUS+1+Code:wght@100..700&family=Nova+Mono&family=Overpass+Mono:wght@300..700&family=Oxygen+Mono&family=PT+Mono&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Share+Tech+Mono&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&family=Sono:wght@200..800&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Syne+Mono&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&family=VT323&family=Xanh+Mono:ital@0;1&display=swap')
+
+layer(base);
+@import 'tailwindcss';
+
+@theme {
+  --color-gray-200: #d5dae1;
+
+  --color-black-500: #1d2235;
+  --color-black: #000;
+  --color-blue-500: #2b77e7;
+
+  --font-worksans: Work Sans, sans-serif;
+  --font-poppins: Poppins, sans-serif;
+
+  --shadow-card: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
 }
 
-body {
-  font-family: var(--font-family) ;
+/*
+  The default border color has changed to `currentColor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}
+@utility f-col {
+  @apply flex flex-col;}
+
+@utility wrapper {
+  @apply container max-w-[80%] mx-auto  md:max-w-[750px] lg:max-w-[860px] xl:max-w-[1140px] 2xl:max-w-[1440px];}
+
+@utility input {
+  @apply bg-white border border-gray-200 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 mt-2.5 font-normal shadow-card;
+}
+
+@utility textarea {
+  @apply block p-2.5 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-200 focus:ring-blue-500 focus:border-blue-500 mt-2.5 font-normal shadow-card;
+}
+
+@utility btn {
+  transition: all 0.3s;
+  @apply rounded;
+  &:hover {
+    @apply bg-green-950;  
+  }
+}
+@utility bg-system{
+  @apply shadow-md drop-shadow-lg shadow-black; 
+  background-color: var(--c-dark-brown);}
+
+@utility dock-btn {
+  @apply hover:bg-gray-900 bg-gray-700 w-12 h-12 rounded-xs hover:text-gray-200;
+}
+
+@utility header {
+  @apply flex w-full fixed border-b-2 items-center;
   background-color: var(--c-dark-brown);
-  color: var(--c-light-beige);
+  border-color: var(--c-green);
+  z-index: 9999;
+  & header {
+    @apply wrapper flex justify-between;
+  }
+}
+@utility system-box-nh{
+  font-family: var(--font-family);
+  border: 2px solid var(--c-gray);
+  border-radius: 0.25rem;
 }
 
-.no-text-cursor{
-  cursor: default;
+@utility system-box-header {
+    @apply absolute ml-2 px-1 select-none -translate-y-3;
+    content: attr(data-project-name);
+    background-color: var(--c-dark-brown);
+    color: var(--c-system-header);}
+
+@utility a-style {
+  @apply  shadow-card shadow-green-800 font-bold hover:opacity-65 system-box-nh;
+  background-color: var(--c-dark-green);}
+
+@utility  experienceArticle{
+  @apply grid ;
+  grid-template-rows: 1fr 1fr;}
+@layer utilities {
+  html {
+    scroll-behavior: smooth;
+  }
+  :root {
+    --font-family: 'JetBrains Mono', monospace;
+    --c-system: #1c1c1c;
+    --c-system-header: #c5c4c4;
+    --c-bg-about: #272529;
+    --c-gray: #ffffff31;
+    --c-light-beige: #eedad1;
+    --c-green: #467a3b;
+    --c-dark-green: #2D5025;
+    --c-dark-brown: #1a1514;
+    --c-light-brown: #997c70;
+    font-display: swap;
+  }
+
+  body {
+    font-family: var(--font-family);
+    background-color: var(--c-dark-brown);
+    color: var(--c-light-beige);
+  }
+  .no-text-cursor {
+    cursor: default;}
 }
 
 @layer utilities {
-  .btn-w-bg{
-    @apply p-2 border-none ;
-    background-color: var(--c-light-brown);    
-  }
-  .f-col {
-    @apply flex flex-col;
-  }
-  .wrapper{
-    @apply container max-w-[80%]  md:max-w-[750px] lg:max-w-[860px] xl:max-w-[1140px] 2xl:max-w-[1440px] mx-auto  ;
-  }
 
-  .input {
-    @apply bg-white border border-gray-200 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 mt-2.5 font-normal shadow-card;
-  }
 
-  .textarea {
-    @apply block p-2.5 w-full text-sm text-gray-900 bg-white rounded-lg border border-gray-200 focus:ring-blue-500 focus:border-blue-500 mt-2.5 font-normal shadow-card;
-  }
-  .btn {
-    transition: all 0.3s;
-    @apply  rounded-[0.25rem]
-  }
-  .btn:hover{
-    transition: all 0.3s;
-    background-color: var(--c-green);
-  }
-  .dock-btn{
-    @apply hover:bg-gray-900 bg-gray-700 w-12 h-12 rounded-sm hover:text-gray-200
-  }
-  .header{
-    @apply flex w-full fixed border-b-2 items-center;
-    background-color: var(--c-dark-brown);
-    border-color: var(--c-green);
-    z-index: 9999
-  }
-  .header header{
-    @apply wrapper flex justify-between;
-  }
-  #menu section{
-    display: none;
-    background-color: var(--c-dark-brown)
-  }
   #menu-button-ul{
     @apply f-col gap-2;
   }
   #menu-button-ul button{
-    @apply p-2 rounded-sm flex justify-between items-center text-base;
-    background-color: var(--c-light-brown);
+    @apply p-2 flex justify-between items-center text-base;
   }
-  .system-box-header::before{
-    @apply absolute ml-2 px-1 select-none -translate-y-3   ;
 
-    background-color: var(--c-dark-brown);
-    color: var(--c-system-header);
-  }
-  #experienceContainer article{
-    @apply flex flex-col;
-  }
-  #experienceContainer article h1{
-    @apply flex items-center justify-center text-center mb-4 text-green-hir h1-clamp-sm flex-1 ;
-  }
-  #experienceContainer article p{
-    @apply p-clamp-sm ;
-  }
+  #experienceContainer article h2{
+    @apply flex items-center justify-center text-center  ;
+    color: var(--c-green);}
+
   #experienceContainer article p:last-child{
-    @apply text-right;
-  }
+    @apply text-right mt-2;}
+  
   #experienceContainer article p span{
-    @apply text-green-hir;
-  }
-  .a-style{
-    @apply bg-green-hir2 shadow-card shadow-green-800 font-bold;
-  }
+    color: var(--c-green);}
+
 }
 
 .show{
@@ -110,25 +146,20 @@ body {
 .h1-clamp{
   font-size:clamp(1.3rem, 2.5vw, 3rem); ;
 }
-.h1-clamp-sm{
+.h1-clamp-sm, #experienceContainer article h2{
   font-size: clamp(1.1rem,1.2vw, 2rem);
 }
 .p-clamp{
   font-size:clamp(0.9rem, 1.25vw, 1.3rem);
 }
-.p-clamp-sm{
+.p-clamp-sm, #experienceContainer article p{
   font-size: clamp(0.75rem, 1vw, 1rem);
 }
 
 .text-green-hir{
   color: var(--c-green);
 }
-.bg-system{
-  background-color: var(--c-dark-brown);
-}
-.bg-green-hir2{
-  background-color: var(--c-green);
-}
+
 .filter-box-active{
   border-color: var(--c-green) !important;
 }
@@ -136,21 +167,13 @@ body {
   background-color: var(--c-green);
   filter: grayscale(60%);
 }
-.border-gray{
- border-color: var(--c-gray-grid);
-}
+
 /*#region System*/
-  .system-font{
-    font-family: var(--font-family);
-  }
-  .system-box-nh{
-    font-family: var(--font-family);
-    border: 2px solid var(--c-gray-grid);
-    border-radius: 0.25rem;
-  }
+
+
   .system-box{
     font-family: var(--font-family);
-    border: 2px solid var(--c-gray-grid);
+    border: 2px solid var(--c-gray);
     border-radius: 0.25rem;
     transition: all 0.5s;
   }
@@ -169,55 +192,29 @@ body {
     color: var(--c-green);
     
   }
+  
 /*#endregion System*/
 
-.gridSectionTheme{
-  color: var(--c-system-header);
-  padding: 1rem;
-  padding-top: 0;
-}
-
-.gridSectionTheme img{
-  border: 2px solid var(--c-gray-grid);
-  user-select: none;
-  width: 100%;
-}
-.gridSectionTheme p{
-  color: white;
-}
 
 .tooltip-text {
   background-color: var(--c-bg-about);
-  border: 2px solid var(--c-gray-grid);
-  color: white;
+  border: 2px solid var(--c-gray);
   visibility: hidden;
-  width: fit-content;
-  text-align: center;
+  opacity: 0;
   border-radius: 5px;
   padding: 5px;
-  position: relative;
-  display: inline-block;
-  top: -8rem;
-  left: 10%;
-  transform: translateX(-50%);
-  opacity: 0;
+  position: absolute;
+  display: flex;
   transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
-  margin-bottom: -1rem;
+  transform:  translateY(-50%);
 }
 
 .tooltip:hover + .tooltip-text , .tooltip-text:hover{
   visibility: visible;
   opacity: 1;
-  transform: translate(-50%) translateY(-50%);
+  transform:  translateY(-0%);
 }
-.test::before{
-  left: 0.5rem;
-  top: -0.8rem;
-  position: absolute;
-  background-color: var(--c-system);
-  padding-left: 0.5rem;
-  padding-right: 0.5rem;
-}
+
 
 .fade{
   opacity: 0;
@@ -246,7 +243,9 @@ body {
     opacity: 0;
   }
 }
-
+#menusection+show{
+  transform: translateX(0vw);
+}
 .fadeIn{
   opacity: 1;
   animation: fadeInAnim 0.4s ease-out ;

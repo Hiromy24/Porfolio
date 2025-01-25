@@ -18,7 +18,7 @@ const Projects = () => {
   } = useFilteredProjects(projectData);
 
   return (
-    <section id='projects' className="f-col lg:flex-row relative mt-8 ">
+    <section id='projects' className="f-col lg:flex-row mt-8">
       <div className="f-col flex-1 ">
 
         <Technologies 
@@ -31,7 +31,7 @@ const Projects = () => {
           uniqueTechnologies={uniqueTechnologies}
           />
 
-        <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  gap-2 gap-y-4 mt-8">
+        <section className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3  gap-2 gap-y-4 mt-8">
         {filteredProjects.map((project) => (
             <Project project={project} key={project.id} />
           ))}

@@ -22,6 +22,7 @@ const Technologies = ({
     uniqueTechnologies,
  }) => {
     const { toggleVisibility, isVisible } = useToggleVisibility();
+
     const toggleTechnology = (tech) => {
       setSelectedTechnologies((prev) =>
         prev.includes(tech) ? prev.filter((t) => t !== tech) : [...prev, tech]
@@ -32,27 +33,38 @@ const Technologies = ({
       };
 
   return (
-    <section className={`w-full  sm:w-auto system-box  self-end rounded system-box-header before:content-["tecnologias"]  ] ${activeCategory !== 'all'?'filter-box-active':''}`}>
-      <section className='flex my-2'>
-        <input type='text' className='ml-2  border-none bg-transparent system-font outline-none' placeholder='Buscar' onInput={handleSearch} value={searchQuery}></input>
-        <button className=' fa-solid fa-chevron-up' onClick={() => toggleVisibility('tecnIcons')}></button>
-        <section id='tecnIcons' className={`system-box  absolute grid grid-rows-2 grid-flow-col gap-x-4 px-2 pt-1  bg-green-hir z-50 -translate-y-2 -translate-x-2 -top-10 space-x-2 ${isVisible('tecnIcons') ? '' : 'hidden'}`}>
+    <section className={`w-full sm:w-auto system-box  self-end  rounded-sm bg-system    ${activeCategory !== 'all'?'filter-box-active':''}`}>
+      <h1 className='system-box-header'>proyectos</h1>
+      <section className='flex my-2 justify-between mx-2 gap-2'>
 
+        <input 
+        type='text' 
+        className='outline-hidden' 
+        placeholder='Buscar' 
+        onInput={handleSearch} 
+        value={searchQuery}></input>
+
+        <button 
+        className={`fa-solid fa-chevron-up a-style rounded text-right p-2  `} 
+        onClick={() => toggleVisibility('tecnIcons')}></button>
+
+        <section id='tecnIcons' className={`system-box bg-system  absolute grid grid-rows-2 grid-flow-col gap-x-4 gap-y-2 p-2    bg-green-hir z-50 -top-33 right-0 space-x-2 ${isVisible('tecnIcons') ? '' : 'hidden'}`}>
         {uniqueTechnologies.map((tech) => (
           <button
           key={tech}
-          className={`btn text-lg flex flex-col items-center min-w-10 ${selectedTechnologies.includes(tech) ? 'filter-active' : ''}`}
+          className={`rounded opacity-35 text-lg f-col items-center min-w-10 ${selectedTechnologies.includes(tech) ? ' opacity-100  ' : ''}`}
           onClick={() => toggleTechnology(tech)}
           >
-            <span className='text-2xl'>{iconMapping[tech]} </span>
+            <span className='text-xl'>{iconMapping[tech]} </span>
             <p> {tech} </p>
           </button>
         ))}
         </section>  
-        <ul className=" gap-3 hidden sm:flex max-w-fit  px-3 font-bold items-center justify-center rounded-lg">
-            <li className={`btn p-1 ${activeCategory === "frontend" ? "filter-active" : ""}`}
+
+        <ul className=" gap-2 hidden sm:flex justify-between  font-bold">
+            <li className={`rounded p-1 a-style   ${activeCategory === "frontend" ? "opacity-65" : ""}`}
                 onClick={() => setActiveCategory((prev) => (prev === "frontend" ? "all" : "frontend"))}>Frontend</li>
-            <li className={`btn p-1 ${activeCategory === "backend" ? "filter-active" : ""}`}
+            <li className={`rounded p-1 a-style  ${activeCategory === "backend" ? "opacity-65" : ""}`}
                 onClick={() => setActiveCategory((prev) => (prev === "backend" ? "all" : "backend"))}>Backend</li>
         </ul>
       </section>
