@@ -5,7 +5,7 @@ import Navbar from './components/Navbar';
 
 const App = () => {
   return (
-        <BrowserRouter basename="/Porfolio">
+        <BrowserRouter>
             <Navbar/>
             <Routes>
             <Route path="/" element={<Home />} />
