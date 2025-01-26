@@ -24,7 +24,7 @@
       "src": "/assets/img/pptGame.webp",
       "alt": "PPT_Game",
       "name": "PPT_Game",
-      "description": "Juego de piedra papel o tijera, con matchmaking administrado desde una maquina virtual EC2.",
+      "description": "Juego de piedra, papel o tijera, con matchmaking administrado desde una máquina  virtual EC2.",
       "categories": ["frontend", "backend"],
       "toolsIcons": ["java", "aws"],
       "github": "https://github.com/Hiromy24/PPTGame"

@@ -168,6 +168,9 @@ layer(base);
   filter: grayscale(60%);
 }
 
+html{
+  overflow-x: hidden;
+}
 /*#region System*/
 
 

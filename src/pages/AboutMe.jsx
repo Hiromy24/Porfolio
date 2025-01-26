@@ -3,7 +3,7 @@ import React from 'react'
 const AboutMe = () => {
   return (
     <section id='aboutMe' className="system-box bg-system scroll-m-4">
-      <h1 className='system-box-header'>descripcion</h1>
+      <h1 className='system-box-header'>descripción</h1>
       <div className='f-col flex-1'>
         <section  className=' md:flex my-20  md:my-40   md:px-4 justify-between   '>
           <section className= 'flex  flex-col-reverse md:flex-row gap-2 md:gap-4 mx-3 sm:mx-6 '>
@@ -25,7 +25,7 @@ const AboutMe = () => {
                     document.getElementById('home').classList.add('translate-x-[-100vw]')}
                   }
                 >
-                  Contactame 
+                  Contáctame 
                 </button>
                 <a 
                   href="/assets/files/henryIllescas-CV.pdf" 
@@ -36,6 +36,7 @@ const AboutMe = () => {
                 </a>
               </section>
             </section>  
+            
             <section className='flex w-[70%] sm:w-[35%] self-center justify-center'>
               <img src="/assets\img\henryIllescas.webp" alt="" className='rounded-full  '/>
             </section>
